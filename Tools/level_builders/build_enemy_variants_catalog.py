@@ -47,9 +47,9 @@ BOUNTY_HUNTER_OVERRIDES: Dict[str, Dict] = {
     },
     "ENM_MB_03": {
         "level_number": 9,
-        "level_id": "L09_Tython",
+        "level_id": "L09_Moraband",
         "base_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage",
-        "spawn_marker_tag": "BossSpawn_MB_03_Tython",
+        "spawn_marker_tag": "BossSpawn_MB_03_Moraband",
     },
 }
 

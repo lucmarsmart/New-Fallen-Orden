@@ -54,8 +54,11 @@ def fix_redirectors(root):
     log("redirectors under", root, len(reds))
     objs = [a.get_asset() for a in reds]
     objs = [o for o in objs if o]
-    if objs:
-        at.fix_up_redirectors_in_assets(objs) if hasattr(at, "fix_up_redirectors_in_assets") else at.fixup_referencers(objs) if hasattr(at, "fixup_referencers") else None
+    names = [d for d in dir(at) if "redirect" in d.lower() or "fix" in d.lower()]
+    log("fixup api candidates", names)
+    if objs and names:
+        getattr(at, names[0])(objs)
+        log("fixup called", names[0], len(objs))
 
 
 def run_job(tag):
