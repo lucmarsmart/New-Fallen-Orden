@@ -35,3 +35,6 @@ READY_FOR_NEXT_AGENT.flag
 # Binary .uasset/.umap project content kept local (Git LFS recommended later)
 Content/
 
+
+__pycache__/
+*.pyc
