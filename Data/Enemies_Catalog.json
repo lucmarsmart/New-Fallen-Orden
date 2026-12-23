@@ -1,0 +1,1716 @@
+{
+    "schema_version":  "1.0.0",
+    "project":  "StarWarsUE59",
+    "ue_version":  "5.9",
+    "modular_human_rule":  "ZERO_NEW_FULL_HUMAN_BODIES_IN_TRIPO_USE_METAHUMAN_OR_MANNY_WITH_MODULAR_SOCKETS_AND_MI",
+    "summary":  {
+                    "existing_enemies_count":  5,
+                    "new_enemies_count":  43,
+                    "total_enemies_count":  48,
+                    "existing_3d_assets_preserved":  56,
+                    "bounty_hunter_mini_bosses":  3
+                },
+    "enemies":  [
+                    {
+                        "id":  "ENM_EX_01",
+                        "name":  "Imperial Stormtrooper",
+                        "origin":  "existing",
+                        "archetype":  "RangedCover",
+                        "faction":  "Empire",
+                        "tier":  "Trooper",
+                        "source_asset":  "C:/Proyectos/Jedi/public/models/stormtrooper/stormtrooper.dae",
+                        "ue_mesh_path":  "/Game/ImportedAssets/Enemies/Imperial/SK_Stormtrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_Stormtrooper_White",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/Weapons/Imperial/SM_Blaster_E11"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_RangedCover",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindRangedCover",
+                        "stats":  {
+                                      "max_hp":  100,
+                                      "max_posture":  60,
+                                      "move_speed_cms":  420,
+                                      "damage_base":  14,
+                                      "attack_range_cm":  2200,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       2,
+                                       3,
+                                       5,
+                                       7,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_EX_02",
+                        "name":  "Imperial Scout Trooper",
+                        "origin":  "existing",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Empire",
+                        "tier":  "Trooper",
+                        "source_asset":  "C:/Proyectos/Jedi/public/models/scout_trooper.glb",
+                        "ue_mesh_path":  "/Game/ImportedAssets/Enemies/Imperial/SK_ScoutTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_Scout_Matte",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/Weapons/Imperial/SM_StunBaton"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MeleeFlanker",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindFlankPosition",
+                        "stats":  {
+                                      "max_hp":  120,
+                                      "max_posture":  80,
+                                      "move_speed_cms":  510,
+                                      "damage_base":  18,
+                                      "attack_range_cm":  220,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       2,
+                                       4,
+                                       6
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_EX_03",
+                        "name":  "Imperial Purge Trooper",
+                        "origin":  "existing",
+                        "archetype":  "ElectroStaff",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "source_asset":  "C:/Proyectos/Jedi/public/models/purge_trooper.glb",
+                        "ue_mesh_path":  "/Game/ImportedAssets/Enemies/Imperial/SK_PurgeTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_Purge_BlackRed",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/Weapons/Imperial/SM_ElectroStaff_Dual"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ElectroStaff",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  280,
+                                      "max_posture":  200,
+                                      "move_speed_cms":  480,
+                                      "damage_base":  32,
+                                      "attack_range_cm":  280,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlow",
+                                                      "PerfectParry",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       5,
+                                       7,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_EX_04",
+                        "name":  "Syndicate Corporate Guard",
+                        "origin":  "existing",
+                        "archetype":  "RangedCover",
+                        "faction":  "Syndicate",
+                        "tier":  "Trooper",
+                        "source_asset":  "C:/Proyectos/Jedi/public/models/Soldier.glb",
+                        "ue_mesh_path":  "/Game/ImportedAssets/Enemies/Mercenaries/SK_SyndicateGuard",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Syndicate_Merc_Olive",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/Weapons/Syndicate/SM_MercCarbine"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_RangedCover",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindRangedCover",
+                        "stats":  {
+                                      "max_hp":  115,
+                                      "max_posture":  70,
+                                      "move_speed_cms":  430,
+                                      "damage_base":  16,
+                                      "attack_range_cm":  2000,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       3,
+                                       4
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_EX_05",
+                        "name":  "La Novena Hermana (Inquisitor Boss)",
+                        "origin":  "existing",
+                        "archetype":  "MultiPhaseBoss",
+                        "faction":  "Inquisition",
+                        "tier":  "Boss",
+                        "source_asset":  "C:/Proyectos/Jedi/public/models/inquisitor_boss.glb",
+                        "ue_mesh_path":  "/Game/ImportedAssets/Enemies/Bosses/SK_Inquisitor_NinthSister",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Inquisitor_NinthSister_4K",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/Weapons/Inquisition/SM_InquisitorSaber_Spinning"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MultiPhaseBoss_Inquisitor",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1650,
+                                      "max_posture":  450,
+                                      "move_speed_cms":  540,
+                                      "damage_base":  45,
+                                      "attack_range_cm":  320,
+                                      "boss_phases":  3,
+                                      "phase_thresholds":  [
+                                                               0.66,
+                                                               0.33
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow_Reduced",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       5
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_01",
+                        "name":  "Imperial Light Skirmisher",
+                        "origin":  "new_modular",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Empire",
+                        "tier":  "Trooper",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_UrbanGrey",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_LightSkirmisher",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Light",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_VibroBlade"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MeleeFlanker",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindFlankPosition",
+                        "stats":  {
+                                      "max_hp":  110,
+                                      "max_posture":  70,
+                                      "move_speed_cms":  540,
+                                      "damage_base":  16,
+                                      "attack_range_cm":  190,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       2,
+                                       3,
+                                       6
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_02",
+                        "name":  "Imperial Recon Sniper",
+                        "origin":  "new_modular",
+                        "archetype":  "Sniper",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_ReconCamo",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_SniperVisor",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Sniper",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindHighGroundSniper",
+                        "stats":  {
+                                      "max_hp":  95,
+                                      "max_posture":  50,
+                                      "move_speed_cms":  400,
+                                      "damage_base":  42,
+                                      "attack_range_cm":  5500,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull",
+                                                      "ForcePush",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       3,
+                                       6,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_03",
+                        "name":  "Imperial Riot Shield Trooper",
+                        "origin":  "new_modular",
+                        "archetype":  "RiotShield",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_RiotDark",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_RiotVisor",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_RiotShield_Imperial",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_StunBaton"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_RiotShield",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AdvanceShieldWall",
+                        "stats":  {
+                                      "max_hp":  185,
+                                      "max_posture":  190,
+                                      "move_speed_cms":  360,
+                                      "damage_base":  22,
+                                      "attack_range_cm":  210,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_DisarmShield",
+                                                      "ForceSlam",
+                                                      "HeavyAttack"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       3,
+                                       5,
+                                       7,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_04",
+                        "name":  "Purge Trooper Electro-Pike",
+                        "origin":  "new_modular",
+                        "archetype":  "ElectroStaff",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/ImportedAssets/Enemies/Imperial/SK_PurgeTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_Purge_CrimsonTrim",
+                        "modular_attachments":  {
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_PurgeElite",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_ElectroPike_Long"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ElectroStaff",
+                        "eqs_query":  "/Game/AI/EQS/EQS_MidRangePoke",
+                        "stats":  {
+                                      "max_hp":  300,
+                                      "max_posture":  220,
+                                      "move_speed_cms":  465,
+                                      "damage_base":  35,
+                                      "attack_range_cm":  350,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow",
+                                                      "StepDodgeCounter"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       6,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_05",
+                        "name":  "Imperial Jumptrooper",
+                        "origin":  "new_modular",
+                        "archetype":  "Jetpack",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_JumpWhiteBlue",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_JetpackSealed",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Backpacks/SM_Jetpack_Imperial",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_BlasterCarbine_E11D"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Jetpack",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AerialVantage",
+                        "stats":  {
+                                      "max_hp":  160,
+                                      "max_posture":  100,
+                                      "move_speed_cms":  580,
+                                      "damage_base":  20,
+                                      "attack_range_cm":  2400,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_AerialStagger",
+                                                      "BlasterDeflect",
+                                                      "ForcePush"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       5,
+                                       7,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_06",
+                        "name":  "Imperial Flametrooper",
+                        "origin":  "new_modular",
+                        "archetype":  "RangedCover",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_IncineratorRed",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_ThermalSealed",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Backpacks/SM_FuelTank_Incinerator",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_Flamethrower_Imperial"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_AreaDenialFlame",
+                        "eqs_query":  "/Game/AI/EQS/EQS_CloseMidRange",
+                        "stats":  {
+                                      "max_hp":  190,
+                                      "max_posture":  110,
+                                      "move_speed_cms":  370,
+                                      "damage_base":  26,
+                                      "attack_range_cm":  900,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_TankDetonate",
+                                                      "ForcePull",
+                                                      "ForceSlow"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       5,
+                                       7
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_07",
+                        "name":  "Heavy Assault Gunner",
+                        "origin":  "new_modular",
+                        "archetype":  "RangedCover",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_HeavyGunmetal",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_HeavyAssault",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_RotaryBlaster_Z6"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_HeavySuppression",
+                        "eqs_query":  "/Game/AI/EQS/EQS_SuppressionLineOfSight",
+                        "stats":  {
+                                      "max_hp":  320,
+                                      "max_posture":  210,
+                                      "move_speed_cms":  330,
+                                      "damage_base":  15,
+                                      "attack_range_cm":  2800,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "BlasterDeflect_DoubleBlade",
+                                                      "ForceSlam",
+                                                      "FlankAttack"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       6,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_08",
+                        "name":  "Purge Commander Dual-Batons",
+                        "origin":  "new_modular",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/ImportedAssets/Enemies/Imperial/SK_PurgeTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_PurgeCommander",
+                        "modular_attachments":  {
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_CommanderCape",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_ElectroBaton_R",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Weapons/SM_ElectroBaton_L"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MeleeFlanker_Elite",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  340,
+                                      "max_posture":  250,
+                                      "move_speed_cms":  525,
+                                      "damage_base":  29,
+                                      "attack_range_cm":  230,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow"
+                                                  ],
+                        "levels":  [
+                                       6,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_09",
+                        "name":  "Imperial Rocket Trooper",
+                        "origin":  "new_modular",
+                        "archetype":  "Jetpack",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_RocketOrange",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_JetpackSealed",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Backpacks/SM_Jetpack_Imperial",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_RocketLauncher_PLX"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Jetpack_Rocket",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AerialVantage",
+                        "stats":  {
+                                      "max_hp":  175,
+                                      "max_posture":  100,
+                                      "move_speed_cms":  450,
+                                      "damage_base":  55,
+                                      "attack_range_cm":  3800,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ReturnRocket",
+                                                      "ForcePull_AerialStagger"
+                                                  ],
+                        "levels":  [
+                                       5,
+                                       7,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_10",
+                        "name":  "Viper-X Recon Probe Droid",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "ProbeDroid",
+                        "faction":  "Empire",
+                        "tier":  "Droid",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_ProbeViper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_ProbeDarkSteel",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ProbeDroid",
+                        "eqs_query":  "/Game/AI/EQS/EQS_HoverOrbit",
+                        "stats":  {
+                                      "max_hp":  90,
+                                      "max_posture":  40,
+                                      "move_speed_cms":  480,
+                                      "damage_base":  15,
+                                      "attack_range_cm":  2000,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ExplosiveThrow",
+                                                      "ForcePull",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       2,
+                                       4,
+                                       7
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_11",
+                        "name":  "BX-Viper Assassin Droid",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "AssassinDroid",
+                        "faction":  "Syndicate",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_AssassinBX",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_AssassinCarbon",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_AssassinDroid",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AcrobaticFlank",
+                        "stats":  {
+                                      "max_hp":  240,
+                                      "max_posture":  160,
+                                      "move_speed_cms":  610,
+                                      "damage_base":  28,
+                                      "attack_range_cm":  240,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       5,
+                                       7,
+                                       8,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_12",
+                        "name":  "KX-9 Enforcer Security Droid",
+                        "origin":  "new_kitbash",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_HeavyDT",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_SecurityBlack",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_SecurityDroidGrappler",
+                        "eqs_query":  "/Game/AI/EQS/EQS_ClosePressure",
+                        "stats":  {
+                                      "max_hp":  310,
+                                      "max_posture":  200,
+                                      "move_speed_cms":  440,
+                                      "damage_base":  36,
+                                      "attack_range_cm":  250,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlow",
+                                                      "StepDodgeCounter",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       4,
+                                       6,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_13",
+                        "name":  "DT-Heavy Suppression Droid",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "HeavyDroid",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_HeavyDT",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_HeavyArmored",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_RotaryBlaster_Z6",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_EnergyBuckler_Droid"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_HeavyDroid",
+                        "eqs_query":  "/Game/AI/EQS/EQS_SuppressionLineOfSight",
+                        "stats":  {
+                                      "max_hp":  460,
+                                      "max_posture":  300,
+                                      "move_speed_cms":  320,
+                                      "damage_base":  24,
+                                      "attack_range_cm":  2600,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlam",
+                                                      "BlasterDeflect_DoubleBlade",
+                                                      "Backstab"
+                                                  ],
+                        "levels":  [
+                                       5,
+                                       7,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_14",
+                        "name":  "Seeker Kamikaze Micro-Droid",
+                        "origin":  "new_kitbash",
+                        "archetype":  "ProbeDroid",
+                        "faction":  "Empire",
+                        "tier":  "Droid",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_ProbeViper",
+                        "scale_override":  0.55,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_KamikazeRed",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_KamikazeSwarm",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DirectRush",
+                        "stats":  {
+                                      "max_hp":  45,
+                                      "max_posture":  10,
+                                      "move_speed_cms":  640,
+                                      "damage_base":  40,
+                                      "attack_range_cm":  160,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ExplosiveThrow",
+                                                      "ForcePull"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       6,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_15",
+                        "name":  "Syndicate Jetpack Bounty Hunter",
+                        "origin":  "new_modular",
+                        "archetype":  "BountyHunter",
+                        "faction":  "BountyHunters",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Bounty_MandoWeathering",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_BountyTVisor",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Backpacks/SM_Jetpack_Bounty",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_BountyCarbine_Twin"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_BountyHunter_Jetpack",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AerialVantage",
+                        "stats":  {
+                                      "max_hp":  380,
+                                      "max_posture":  220,
+                                      "move_speed_cms":  550,
+                                      "damage_base":  30,
+                                      "attack_range_cm":  2500,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_AerialStagger",
+                                                      "ForcePush_ReturnGrenade",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       6,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_16",
+                        "name":  "Beskar-Plate Heavy Mercenary",
+                        "origin":  "new_modular",
+                        "archetype":  "BountyHunter",
+                        "faction":  "BountyHunters",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.08,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Bounty_BeskarDark",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_BountyArmShield",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_HeavyShotgun_Blaster"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_BountyHunter_Tank",
+                        "eqs_query":  "/Game/AI/EQS/EQS_ClosePressure",
+                        "stats":  {
+                                      "max_hp":  480,
+                                      "max_posture":  310,
+                                      "move_speed_cms":  390,
+                                      "damage_base":  38,
+                                      "attack_range_cm":  1200,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlam",
+                                                      "HeavyAttack",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       7,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_17",
+                        "name":  "Cyber-Marksman Bounty Hunter",
+                        "origin":  "new_modular",
+                        "archetype":  "Sniper",
+                        "faction":  "BountyHunters",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Bounty_CyberStealth",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_CyberOptic",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_DisruptorRifle"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Sniper_Bounty",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindHighGroundSniper",
+                        "stats":  {
+                                      "max_hp":  260,
+                                      "max_posture":  140,
+                                      "move_speed_cms":  500,
+                                      "damage_base":  48,
+                                      "attack_range_cm":  5000,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       6,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_18",
+                        "name":  "Felucian Stalker Hound",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "WildBeast",
+                        "faction":  "Wildlife",
+                        "tier":  "Fauna",
+                        "ue_mesh_path":  "/Game/TripoAssets/Creatures/SK_Creature_StalkerHound",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Creature_FelucianBio",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_WildBeast_Pack",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BeastCirclePack",
+                        "stats":  {
+                                      "max_hp":  140,
+                                      "max_posture":  80,
+                                      "move_speed_cms":  660,
+                                      "damage_base":  22,
+                                      "attack_range_cm":  240,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry_InstantStagger",
+                                                      "ForcePush",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       4
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_19",
+                        "name":  "Dune Sand-Ripper",
+                        "origin":  "new_kitbash",
+                        "archetype":  "WildBeast",
+                        "faction":  "Wildlife",
+                        "tier":  "Fauna",
+                        "ue_mesh_path":  "/Game/TripoAssets/Creatures/SK_Creature_StalkerHound",
+                        "scale_override":  1.18,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Creature_DuneSandPlates",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_WildBeast_Burrow",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AmbushEmerge",
+                        "stats":  {
+                                      "max_hp":  210,
+                                      "max_posture":  120,
+                                      "move_speed_cms":  620,
+                                      "damage_base":  28,
+                                      "attack_range_cm":  260,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlam_ForceEmerge",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       6
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_20",
+                        "name":  "Cryo-Wampa Glacial Ravager",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "ArmoredBeast",
+                        "faction":  "Wildlife",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Creatures/SK_Creature_GlacialRavager",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Creature_CryoFrostFur",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ArmoredBeast_Glacial",
+                        "eqs_query":  "/Game/AI/EQS/EQS_ClosePressure",
+                        "stats":  {
+                                      "max_hp":  520,
+                                      "max_posture":  280,
+                                      "move_speed_cms":  470,
+                                      "damage_base":  44,
+                                      "attack_range_cm":  340,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ReturnIceBoulder",
+                                                      "StepDodgeCounter",
+                                                      "ForceSlow"
+                                                  ],
+                        "levels":  [
+                                       7
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_21",
+                        "name":  "Underworld Acid-Gorger",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "WildBeast",
+                        "faction":  "Wildlife",
+                        "tier":  "Fauna",
+                        "ue_mesh_path":  "/Game/TripoAssets/Creatures/SK_Creature_AcidGorger",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Creature_AcidCarapace",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_WildBeast_AcidSpitter",
+                        "eqs_query":  "/Game/AI/EQS/EQS_MidRangeSpit",
+                        "stats":  {
+                                      "max_hp":  195,
+                                      "max_posture":  90,
+                                      "move_speed_cms":  490,
+                                      "damage_base":  24,
+                                      "attack_range_cm":  1400,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       4,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_22",
+                        "name":  "Obsidian Armored Behemoth",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "ArmoredBeast",
+                        "faction":  "Wildlife",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Creatures/SK_Creature_ObsidianBehemoth",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Creature_ObsidianPlates",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ArmoredBeast_Juggernaut",
+                        "eqs_query":  "/Game/AI/EQS/EQS_ChargeLine",
+                        "stats":  {
+                                      "max_hp":  680,
+                                      "max_posture":  360,
+                                      "move_speed_cms":  450,
+                                      "damage_base":  52,
+                                      "attack_range_cm":  380,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlam_ExposeFlank",
+                                                      "StepDodgeCounter"
+                                                  ],
+                        "levels":  [
+                                       6,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_23",
+                        "name":  "Dark Side Acolyte — Shadow Blade",
+                        "origin":  "new_modular",
+                        "archetype":  "DarkAcolyte",
+                        "faction":  "Inquisition",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_DarkAcolyte_ObsidianCloth",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Blade",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+                                                    "hand_r_weapon":  "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_DarkAcolyte_Melee",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  360,
+                                      "max_posture":  260,
+                                      "move_speed_cms":  560,
+                                      "damage_base":  34,
+                                      "attack_range_cm":  250,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForcePush_Clash",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       6,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_24",
+                        "name":  "Dark Side Acolyte — Force Weaver",
+                        "origin":  "new_modular",
+                        "archetype":  "DarkAcolyte",
+                        "faction":  "Inquisition",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+                        "material_instance":  "/Game/Materials/Enemies/MI_DarkAcolyte_VioletRitual",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Ritual",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+                                                    "hand_r_weapon":  "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_02"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_DarkAcolyte_Caster",
+                        "eqs_query":  "/Game/AI/EQS/EQS_MidRangeCaster",
+                        "stats":  {
+                                      "max_hp":  290,
+                                      "max_posture":  190,
+                                      "move_speed_cms":  490,
+                                      "damage_base":  30,
+                                      "attack_range_cm":  2200,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_InterruptCast",
+                                                      "ForcePush_ReturnDebris"
+                                                  ],
+                        "levels":  [
+                                       7,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_25",
+                        "name":  "Inquisitor Vaelor — The Twin-Arc",
+                        "origin":  "new_modular",
+                        "archetype":  "Inquisitor",
+                        "faction":  "Inquisition",
+                        "tier":  "Boss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Inquisitor_Vaelor_CarbonRed",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Vaelor",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+                                                    "hand_r_weapon":  "/Game/TripoAssets/Lightsabers/SM_Saber_InquisitorTwinArc"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Inquisitor_TwinArc",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1400,
+                                      "max_posture":  420,
+                                      "move_speed_cms":  580,
+                                      "damage_base":  40,
+                                      "attack_range_cm":  310,
+                                      "boss_phases":  2,
+                                      "phase_thresholds":  [
+                                                               0.5
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForcePush_BoomerangDeflect"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       7
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_26",
+                        "name":  "Inquisitor Nyx — The Duelist",
+                        "origin":  "new_modular",
+                        "archetype":  "Inquisitor",
+                        "faction":  "Inquisition",
+                        "tier":  "Boss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Inquisitor_Nyx_ChromeCrimson",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Nyx",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+                                                    "hand_r_weapon":  "/Game/TripoAssets/Lightsabers/SM_Saber_DuelistCurved",
+                                                    "hand_l_offhand":  "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Inquisitor_Duelist",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1350,
+                                      "max_posture":  460,
+                                      "move_speed_cms":  620,
+                                      "damage_base":  36,
+                                      "attack_range_cm":  260,
+                                      "boss_phases":  2,
+                                      "phase_thresholds":  [
+                                                               0.5
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry_Chain",
+                                                      "StepDodgeCounter"
+                                                  ],
+                        "levels":  [
+                                       6,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_27",
+                        "name":  "Lord Malakor — Warden of the Vault",
+                        "origin":  "new_modular",
+                        "archetype":  "MultiPhaseBoss",
+                        "faction":  "Inquisition",
+                        "tier":  "FinalBoss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.07,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Boss_Malakor_ObsidianGold",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/TripoAssets/BossParts/SM_CrownHelmet_Malakor",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_SithLord",
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_SithLord",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cape_ChaosCloth_Malakor",
+                                                    "hand_r_weapon":  "/Game/TripoAssets/Lightsabers/SM_Saber_CrossguardAncient"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MultiPhaseBoss_Malakor",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  2600,
+                                      "max_posture":  620,
+                                      "move_speed_cms":  570,
+                                      "damage_base":  52,
+                                      "attack_range_cm":  330,
+                                      "boss_phases":  3,
+                                      "phase_thresholds":  [
+                                                               0.66,
+                                                               0.33
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForcePush_Clash",
+                                                      "ForceSlam_PhaseBreak"
+                                                  ],
+                        "levels":  [
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_28",
+                        "name":  "Dreadnought Siege Walker MK-IV",
+                        "origin":  "new_tripo_base",
+                        "archetype":  "MultiPhaseBoss",
+                        "faction":  "Empire",
+                        "tier":  "Boss",
+                        "ue_mesh_path":  "/Game/TripoAssets/Bosses/SK_Boss_SiegeWalkerMK4",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Boss_SiegeWalker_Steel",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MultiPhaseBoss_Walker",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  2200,
+                                      "max_posture":  550,
+                                      "move_speed_cms":  280,
+                                      "damage_base":  58,
+                                      "attack_range_cm":  3600,
+                                      "boss_phases":  3,
+                                      "phase_thresholds":  [
+                                                               0.66,
+                                                               0.33
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_StripLegArmor",
+                                                      "ForcePush_ReturnMissile",
+                                                      "CoreExpose"
+                                                  ],
+                        "levels":  [
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_29",
+                        "name":  "Imperial Shadow Sniper",
+                        "origin":  "new_modular",
+                        "archetype":  "Sniper",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_ShadowSniper_MatteBlack",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_SniperVisor",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Sniper",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindHighGroundSniper",
+                        "stats":  {
+                                      "max_hp":  140,
+                                      "max_posture":  70,
+                                      "move_speed_cms":  460,
+                                      "damage_base":  50,
+                                      "attack_range_cm":  5800,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       5,
+                                       7,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_30",
+                        "name":  "Coruscant Shock Trooper",
+                        "origin":  "new_modular",
+                        "archetype":  "RangedCover",
+                        "faction":  "Empire",
+                        "tier":  "Specialist",
+                        "base_rig":  "/Game/ImportedAssets/Enemies/Imperial/SK_Stormtrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_CoruscantShock_Crimson",
+                        "modular_attachments":  {
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Light",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_BlasterCarbine_E11D"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_RangedCover",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindRangedCover",
+                        "stats":  {
+                                      "max_hp":  150,
+                                      "max_posture":  95,
+                                      "move_speed_cms":  435,
+                                      "damage_base":  20,
+                                      "attack_range_cm":  2400,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       1,
+                                       2,
+                                       5,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_31",
+                        "name":  "Purge Electro-Blade Duelist",
+                        "origin":  "new_modular",
+                        "archetype":  "ElectroStaff",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/ImportedAssets/Enemies/Imperial/SK_PurgeTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_Purge_GoldEdge",
+                        "modular_attachments":  {
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_PurgeElite",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ElectroStaff",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  330,
+                                      "max_posture":  240,
+                                      "move_speed_cms":  510,
+                                      "damage_base":  36,
+                                      "attack_range_cm":  260,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow",
+                                                      "StepDodgeCounter"
+                                                  ],
+                        "levels":  [
+                                       5,
+                                       6,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_32",
+                        "name":  "Arctic Snow-Scout Flanker",
+                        "origin":  "new_modular",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Empire",
+                        "tier":  "Trooper",
+                        "base_rig":  "/Game/ImportedAssets/Enemies/Imperial/SK_ScoutTrooper",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_ArcticSnow_Frost",
+                        "modular_attachments":  {
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Light",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_VibroBlade"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MeleeFlanker",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindFlankPosition",
+                        "stats":  {
+                                      "max_hp":  145,
+                                      "max_posture":  90,
+                                      "move_speed_cms":  555,
+                                      "damage_base":  21,
+                                      "attack_range_cm":  215,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       4,
+                                       7
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_33",
+                        "name":  "Imperial Shield-Captain",
+                        "origin":  "new_modular",
+                        "archetype":  "RiotShield",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.06,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_ShieldCaptain_Obsidian",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_RiotVisor",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_CommanderCape",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_RiotShield_Imperial",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_ElectroBaton_R"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_RiotShield",
+                        "eqs_query":  "/Game/AI/EQS/EQS_AdvanceShieldWall",
+                        "stats":  {
+                                      "max_hp":  310,
+                                      "max_posture":  270,
+                                      "move_speed_cms":  385,
+                                      "damage_base":  30,
+                                      "attack_range_cm":  230,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_DisarmShield",
+                                                      "ForceSlam",
+                                                      "HeavyAttack"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       5,
+                                       7,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_34",
+                        "name":  "Heavy Mortar/Flak Trooper",
+                        "origin":  "new_modular",
+                        "archetype":  "RangedCover",
+                        "faction":  "Empire",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.05,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Imperial_FlakHazard_Amber",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_HeavyAssault",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_RocketLauncher_PLX"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_HeavySuppression",
+                        "eqs_query":  "/Game/AI/EQS/EQS_SuppressionLineOfSight",
+                        "stats":  {
+                                      "max_hp":  295,
+                                      "max_posture":  195,
+                                      "move_speed_cms":  345,
+                                      "damage_base":  46,
+                                      "attack_range_cm":  3400,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ReturnRocket",
+                                                      "ForceSlam",
+                                                      "FlankAttack"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       6,
+                                       8,
+                                       9
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_35",
+                        "name":  "BX-Commando Sniper Droid",
+                        "origin":  "new_kitbash",
+                        "archetype":  "AssassinDroid",
+                        "faction":  "Syndicate",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_AssassinBX",
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_AssassinCommando_Slate",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Sniper",
+                        "eqs_query":  "/Game/AI/EQS/EQS_FindHighGroundSniper",
+                        "stats":  {
+                                      "max_hp":  210,
+                                      "max_posture":  130,
+                                      "move_speed_cms":  570,
+                                      "damage_base":  44,
+                                      "attack_range_cm":  4800,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull",
+                                                      "BlasterDeflect",
+                                                      "PerfectParry"
+                                                  ],
+                        "levels":  [
+                                       4,
+                                       6,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_36",
+                        "name":  "Viper-S Cryo Probe Droid",
+                        "origin":  "new_kitbash",
+                        "archetype":  "ProbeDroid",
+                        "faction":  "Empire",
+                        "tier":  "Droid",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_ProbeViper",
+                        "scale_override":  1.1,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Droid_ProbeCryo_IceBlue",
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_ProbeDroid",
+                        "eqs_query":  "/Game/AI/EQS/EQS_HoverOrbit",
+                        "stats":  {
+                                      "max_hp":  125,
+                                      "max_posture":  55,
+                                      "move_speed_cms":  465,
+                                      "damage_base":  18,
+                                      "attack_range_cm":  1900,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush_ExplosiveThrow",
+                                                      "ForcePull",
+                                                      "BlasterDeflect"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       5,
+                                       7,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_37",
+                        "name":  "Syndicate Stim-Berserker",
+                        "origin":  "new_modular",
+                        "archetype":  "MeleeFlanker",
+                        "faction":  "Syndicate",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.09,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Syndicate_Berserker_RustGreen",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MeleeFlanker_Elite",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DirectRush",
+                        "stats":  {
+                                      "max_hp":  355,
+                                      "max_posture":  190,
+                                      "move_speed_cms":  585,
+                                      "damage_base":  33,
+                                      "attack_range_cm":  235,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForceSlow",
+                                                      "ForceSlam"
+                                                  ],
+                        "levels":  [
+                                       2,
+                                       3,
+                                       4,
+                                       6,
+                                       8
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_38",
+                        "name":  "Moraband Sith Marauder",
+                        "origin":  "new_modular",
+                        "archetype":  "DarkAcolyte",
+                        "faction":  "Inquisition",
+                        "tier":  "Elite",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.05,
+                        "material_instance":  "/Game/Materials/Enemies/MI_DarkAcolyte_Moraband_CrimsonAsh",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Blade",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+                                                    "hand_r_weapon":  "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03",
+                                                    "hand_l_offhand":  "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_02"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_DarkAcolyte_Melee",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  420,
+                                      "max_posture":  290,
+                                      "move_speed_cms":  595,
+                                      "damage_base":  39,
+                                      "attack_range_cm":  265,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry",
+                                                      "ForcePush_Clash",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       6,
+                                       8,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_39",
+                        "name":  "Tython Ancient Sentinel Construct",
+                        "origin":  "new_kitbash",
+                        "archetype":  "HeavyDroid",
+                        "faction":  "AncientOrder",
+                        "tier":  "Elite",
+                        "ue_mesh_path":  "/Game/TripoAssets/Droids/SK_Droid_HeavyDT",
+                        "scale_override":  1.15,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Construct_TythonStoneGold",
+                        "modular_attachments":  {
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_ElectroPike_Long",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_EnergyBuckler_Droid"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_HeavyDroid",
+                        "eqs_query":  "/Game/AI/EQS/EQS_DuelSpacing",
+                        "stats":  {
+                                      "max_hp":  540,
+                                      "max_posture":  350,
+                                      "move_speed_cms":  350,
+                                      "damage_base":  42,
+                                      "attack_range_cm":  340,
+                                      "boss_phases":  1
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForceSlam",
+                                                      "PerfectParry",
+                                                      "Backstab"
+                                                  ],
+                        "levels":  [
+                                       3,
+                                       6,
+                                       9,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_NEW_40",
+                        "name":  "Grand Inquisitor Echo",
+                        "origin":  "new_modular",
+                        "archetype":  "Inquisitor",
+                        "faction":  "Inquisition",
+                        "tier":  "Boss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.06,
+                        "material_instance":  "/Game/Materials/Enemies/MI_Inquisitor_GrandEcho_SpectralWhiteRed",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Vaelor",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+                                                    "clavicle_r_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cape_ChaosCloth_Malakor",
+                                                    "hand_r_weapon":  "/Game/TripoAssets/Lightsabers/SM_Saber_InquisitorTwinArc"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_Inquisitor_TwinArc",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1850,
+                                      "max_posture":  520,
+                                      "move_speed_cms":  600,
+                                      "damage_base":  48,
+                                      "attack_range_cm":  315,
+                                      "boss_phases":  3,
+                                      "phase_thresholds":  [
+                                                               0.66,
+                                                               0.33
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "PerfectParry_Chain",
+                                                      "ForcePush_BoomerangDeflect",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       8,
+                                       10
+                                   ]
+                    },
+                    {
+                        "id":  "ENM_MB_01",
+                        "name":  "Zaruk Spore-Hunter (Felucia Jetpack Bounty Hunter)",
+                        "origin":  "new_modular",
+                        "archetype":  "BountyHunter",
+                        "faction":  "Bounty Hunters Guild",
+                        "tier":  "MiniBoss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "material_instance":  "/Game/Materials/Enemies/MI_BountyHunter_Zaruk_SporeGreenToxic",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_BountyTVisor",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Backpacks/SM_Jetpack_Bounty",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_BountyCarbine_Twin"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MiniBoss_JetpackAerial",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  900,
+                                      "max_posture":  260,
+                                      "move_speed_cms":  640,
+                                      "damage_base":  30,
+                                      "attack_range_cm":  2500,
+                                      "boss_phases":  2,
+                                      "phase_thresholds":  [
+                                                               0.5
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull",
+                                                      "ForceSlow",
+                                                      "PerfectParry",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       3
+                                   ],
+                        "extra_tripo_credits":  0,
+                        "reuses":  "ENM_NEW_15 body + new MI; jetpack dive-bomb, spore grenades",
+                        "mini_boss_level":  3
+                    },
+                    {
+                        "id":  "ENM_MB_02",
+                        "name":  "Vex Kryo-Sniper (Ilum Cyber-Marksman Bounty Hunter)",
+                        "origin":  "new_modular",
+                        "archetype":  "BountyHunter",
+                        "faction":  "Bounty Hunters Guild",
+                        "tier":  "MiniBoss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Quinn",
+                        "material_instance":  "/Game/Materials/Enemies/MI_BountyHunter_Vex_CryoFrostBlue",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_CyberOptic",
+                                                    "spine_03_backpack":  "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_DisruptorRifle"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MiniBoss_CryoSniperRepositioner",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1000,
+                                      "max_posture":  280,
+                                      "move_speed_cms":  560,
+                                      "damage_base":  34,
+                                      "attack_range_cm":  5000,
+                                      "boss_phases":  2,
+                                      "phase_thresholds":  [
+                                                               0.5
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePush",
+                                                      "BlasterDeflect",
+                                                      "ForceSlow",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       6
+                                   ],
+                        "extra_tripo_credits":  0,
+                        "reuses":  "ENM_NEW_17 body + new MI; cryo rounds, relocates between ice pillars",
+                        "mini_boss_level":  6
+                    },
+                    {
+                        "id":  "ENM_MB_03",
+                        "name":  "Brakka Ironhide (Beskar Heavy Bounty Hunter)",
+                        "origin":  "new_modular",
+                        "archetype":  "BountyHunter",
+                        "faction":  "Bounty Hunters Guild",
+                        "tier":  "MiniBoss",
+                        "base_rig":  "/Game/Characters/Mannequins/Meshes/SKM_Manny",
+                        "scale_override":  1.08,
+                        "material_instance":  "/Game/Materials/Enemies/MI_BountyHunter_Brakka_BeskarAshRed",
+                        "modular_attachments":  {
+                                                    "head_helmet":  "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+                                                    "clavicle_l_pauldron":  "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+                                                    "hand_l_offhand":  "/Game/ModularParts/Shields/SM_BountyArmShield",
+                                                    "hand_r_weapon":  "/Game/ModularParts/Weapons/SM_HeavyShotgun_Blaster"
+                                                },
+                        "behavior_tree":  "/Game/AI/BehaviorTrees/BT_MiniBoss_BeskarHeavyBrawler",
+                        "eqs_query":  "/Game/AI/EQS/EQS_BossArenaControl",
+                        "stats":  {
+                                      "max_hp":  1300,
+                                      "max_posture":  380,
+                                      "move_speed_cms":  480,
+                                      "damage_base":  38,
+                                      "attack_range_cm":  1200,
+                                      "boss_phases":  2,
+                                      "phase_thresholds":  [
+                                                               0.5
+                                                           ]
+                                  },
+                        "force_vulnerabilities":  [
+                                                      "ForcePull_ArmorRip",
+                                                      "PerfectParry_Chain",
+                                                      "CounterWindow"
+                                                  ],
+                        "levels":  [
+                                       9
+                                   ],
+                        "extra_tripo_credits":  0,
+                        "reuses":  "ENM_NEW_16 body + new MI; flamethrower, missile barrage, shield-break phase",
+                        "mini_boss_level":  9
+                    }
+                ]
+}

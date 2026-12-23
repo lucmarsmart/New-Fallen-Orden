@@ -1,0 +1,40 @@
+=== PROMPT DE CONTROL: PRIORIDADES, CRONÓMETRO, AHORRO DE CRÉDITOS Y ENTREGA FINAL ===
+
+1. PROTOCOLO DE ESPERA AUTOMÁTICA CON CRONÓMETRO (OBLIGATORIO ANTES DE EMPEZAR):
+- Verifica si existe el archivo bandera:
+  `C:\Proyectos\El juego definitivo\READY_FOR_NEXT_AGENT.flag`
+- Si TODAVÍA NO EXISTE (porque Epic Games Launcher sigue descargando packs en `C:\ProgramData\Epic\EpicGamesLauncher\VaultCache` y el agente anterior aún está cerrando la importación final):
+  1. NO abras UE 5.9 ni modifiques `Content\` todavía.
+  2. Activa inmediatamente un cronómetro con `schedule` (`CronExpression: "*/15 * * * *"`, `MaxIterations: 24`) para revisar cada 15 minutos hasta que exista `C:\Proyectos\El juego definitivo\READY_FOR_NEXT_AGENT.flag` (o hasta que `VaultCache` lleve más de 15 minutos sin ninguna escritura nueva y `UnrealEditor.exe` esté cerrado).
+  3. Apenas se cumpla esa condición, cancela el cronómetro con `manage_task` y comienza la construcción del juego.
+
+2. PRIORIDAD DE REGLAS Y CORRECCIONES (MANDA SOBRE CUALQUIER CONTRADICCIÓN DEL PROMPT ANTERIOR):
+- Personalidad y rostro del MetaHuman (`Kaelen Varr`):
+  * Basarse EXACTAMENTE en la imagen adjunta (también guardada en `C:\Proyectos\El juego definitivo\Docs\Reference\Protagonist_Reference.jpg`).
+  * SIN BARBA (totalmente afeitado, cero stubble).
+  * OJOS CELESTES OSCURO (`IOR 1.376`, córnea húmeda, POM y tear line).
+  * COMPORTAMIENTO Y EXPRESIÓN EXACTA DE CAL KESTIS EN *STAR WARS JEDI: FALLEN ORDER*: valiente, decidido y solitario, con calidez hacia su droide `K4-L` y postura ágil. IGNORAR por completo cualquier mención previa a "nervioso y tímido".
+- PROHIBIDO REGENERAR LO QUE YA ESTÁ TERMINADO Y COMPILADO:
+  * NO vuelvas a escribir la arquitectura, la biblia/guión de los 10 niveles (`Docs\09_Master_Handoff_Prompt_And_Complete_Game_Script.md`), el catálogo de 45 enemigos (`Data\Enemies_Catalog.json`), el presupuesto Tripo de 2,945 cr (`Docs\04_Tripo_2900_Credit_Budget_Plan.md`) ni los 36 archivos C++ (ya compilados con 0 errores en `UnrealEditor-StarWarsUE59.dll`).
+  * Pasa DIRECTO a importar assets en UE 5.9, crear el MetaHuman, Blueprints, DataTables, animaciones, VFX, audio, mapas (Niveles 1–10 + Menú con Selector Directo 1–10), cinemáticas Sequencer y QA.
+
+3. ASIGNACIÓN OBLIGATORIA DE SUBAGENTES PARA AHORRAR CRÉDITOS HASTA TERMINAR EL JUEGO:
+- **Orquestador / Director Principal:** `Gemini Helium (Medium)` (contexto largo para coordinar fases, revisar capturas del MetaHuman/Editor y evitar re-leer archivos innecesarios).
+- **Tareas fáciles, estructuradas y repetitivas (para aprovechar mejor los créditos):** `Claude Sonnet`
+  * Scripts Python de UE 5.9, importación y organización de packs, creación de UI/UMG, DataTables, ajustes de JSON, validación del presupuesto Tripo y diálogos.
+- **Trabajo paralelo masivo en lotes:** `Gemini Hydrogen (Low/Medium)`
+  * Poblado de los Niveles 1–10, variantes modulares de los 45 enemigos, rutas de parkour, zonas de monturas y colisiones.
+- **Lookdev visual, MetaHuman, Lumen/Nanite, Niagara VFX y Auditoría AAA vs. *Jedi: Survivor*:** `Gemini Helium (Medium / Low)`.
+- **Solo emergencias técnicas:** `Claude Opus`
+  * Reservar EXCLUSIVAMENTE para bugs complejos de C++, compilación UE 5.9 o física Chaos cuando `Sonnet` o `Helium` no puedan resolverlos. NO usarlo en tareas rutinarias.
+- **Estrategia de ahorro:** Construir y validar primero el Vertical Slice (`L00_MainMenu_Sanctuary` + `L01_Bracca_Scrapyard` jugable) antes de replicar la estructura a los Niveles 2–10. Prohibido gastar créditos de Tripo (>2,945 cr) o ElevenLabs fuera de voces principales.
+- **Nota Tripo MCP:** El servidor `tripo-3d_tripo` (Developer API) reporta balance `0`. Usa **`tripo-studio_tripo-studio`** si los créditos están en Tripo Studio; y si tampoco hay créditos, prioriza **Blender procedural + packs de Fab + assets existentes de `C:\Proyectos\Jedi\public\models\`**.
+
+4. ENTREGA FINAL AUTOMÁTICA POR GMAIL (`Fedemars@gmail.com`):
+- Google Drive (`gdrive`) y Gmail (`gmail`) YA están conectados como `lucmarsmart@gmail.com`.
+- Al terminar y empaquetar el build final de Windows (`.exe` + `.pak`) sin errores:
+  1. Como Gmail solo admite adjuntos de hasta 25 MB, sube el `.zip` del juego empaquetado a **Google Drive** (si entra en la cuota disponible de la cuenta) y obtén el enlace de descarga compartido.
+  2. Envía un correo por **Gmail** a **`Fedemars@gmail.com`** con:
+     - Asunto: `Star Wars: Ash of the Archive (UE 5.9) — Build Final Listo`
+     - Cuerpo: enlace de descarga en Google Drive, resumen de los 10 niveles/planetas, controles principales, cómo abrir el Selector de Capítulos (1–10) y reporte final del auditor AAA vs. *Jedi: Survivor*.
+  3. Si el build supera el espacio libre de Google Drive o falta algún permiso de Gmail/Drive, deja el `.zip` listo en `C:\Proyectos\El juego definitivo\Build_Final\` y envía igualmente el correo de aviso.

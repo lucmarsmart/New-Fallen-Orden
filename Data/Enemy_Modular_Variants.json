@@ -1,0 +1,964 @@
+{
+  "schema_version": "1.0.0",
+  "total_variants": 48,
+  "tripo_credits_spent": 0,
+  "bounty_hunter_levels": [
+    3,
+    6,
+    9
+  ],
+  "variants": [
+    {
+      "id": "ENM_EX_01",
+      "name": "Imperial Stormtrooper",
+      "archetype": "RangedCover",
+      "tier": "Trooper",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_Stormtrooper_White",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/Weapons/Imperial/SM_Blaster_E11"
+      },
+      "levels": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_EX_02",
+      "name": "Imperial Scout Trooper",
+      "archetype": "MeleeFlanker",
+      "tier": "Trooper",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_Scout_Matte",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/Weapons/Imperial/SM_StunBaton"
+      },
+      "levels": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_EX_03",
+      "name": "Imperial Purge Trooper",
+      "archetype": "ElectroStaff",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/purge_trooper/SkeletalMeshes/SK_PurgeTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_Purge_BlackRed",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/Weapons/Imperial/SM_ElectroStaff_Dual"
+      },
+      "levels": [
+        1,
+        5,
+        7,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_EX_04",
+      "name": "Syndicate Corporate Guard",
+      "archetype": "RangedCover",
+      "tier": "Trooper",
+      "faction": "Syndicate",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Syndicate_Merc_Olive",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/Weapons/Syndicate/SM_MercCarbine"
+      },
+      "levels": [
+        1,
+        3,
+        4
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_EX_05",
+      "name": "La Novena Hermana (Inquisitor Boss)",
+      "archetype": "MultiPhaseBoss",
+      "tier": "Boss",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Skins/Tier2/Elemental/Meshes/Rampage_Elemental",
+      "material_instance": "/Game/Materials/Enemies/MI_Inquisitor_NinthSister_4K",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/Weapons/Inquisition/SM_InquisitorSaber_Spinning"
+      },
+      "levels": [
+        1,
+        5
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_01",
+      "name": "Imperial Light Skirmisher",
+      "archetype": "MeleeFlanker",
+      "tier": "Trooper",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_UrbanGrey",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_LightSkirmisher",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Light",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_VibroBlade"
+      },
+      "levels": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_02",
+      "name": "Imperial Recon Sniper",
+      "archetype": "Sniper",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Meshes/Gideon",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_ReconCamo",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_SniperVisor",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+      },
+      "levels": [
+        2,
+        3,
+        6,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_03",
+      "name": "Imperial Riot Shield Trooper",
+      "archetype": "RiotShield",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_RiotDark",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_RiotVisor",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_RiotShield_Imperial",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_StunBaton"
+      },
+      "levels": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_04",
+      "name": "Purge Trooper Electro-Pike",
+      "archetype": "ElectroStaff",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/purge_trooper/SkeletalMeshes/SK_PurgeTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_Purge_CrimsonTrim",
+      "modular_attachments": {
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_PurgeElite",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_ElectroPike_Long"
+      },
+      "levels": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_05",
+      "name": "Imperial Jumptrooper",
+      "archetype": "Jetpack",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Meshes/SM_Countess",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_JumpWhiteBlue",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_JetpackSealed",
+        "spine_03_backpack": "/Game/ModularParts/Backpacks/SM_Jetpack_Imperial",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_BlasterCarbine_E11D"
+      },
+      "levels": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_06",
+      "name": "Imperial Flametrooper",
+      "archetype": "RangedCover",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_IncineratorRed",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_ThermalSealed",
+        "spine_03_backpack": "/Game/ModularParts/Backpacks/SM_FuelTank_Incinerator",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_Flamethrower_Imperial"
+      },
+      "levels": [
+        2,
+        5,
+        7
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_07",
+      "name": "Heavy Assault Gunner",
+      "archetype": "RangedCover",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_HeavyGunmetal",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_HeavyAssault",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_RotaryBlaster_Z6"
+      },
+      "levels": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_08",
+      "name": "Purge Commander Dual-Batons",
+      "archetype": "MeleeFlanker",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_PurgeCommander",
+      "modular_attachments": {
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_CommanderCape",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_ElectroBaton_R",
+        "hand_l_offhand": "/Game/ModularParts/Weapons/SM_ElectroBaton_L"
+      },
+      "levels": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_09",
+      "name": "Imperial Rocket Trooper",
+      "archetype": "Jetpack",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Meshes/SM_Countess",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_RocketOrange",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_JetpackSealed",
+        "spine_03_backpack": "/Game/ModularParts/Backpacks/SM_Jetpack_Imperial",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_RocketLauncher_PLX"
+      },
+      "levels": [
+        5,
+        7,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_10",
+      "name": "Viper-X Recon Probe Droid",
+      "archetype": "ProbeDroid",
+      "tier": "Droid",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Ranged_Dawn",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_ProbeDarkSteel",
+      "modular_attachments": {},
+      "levels": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_11",
+      "name": "BX-Viper Assassin Droid",
+      "archetype": "AssassinDroid",
+      "tier": "Elite",
+      "faction": "Syndicate",
+      "verified_base_skeletal_mesh": "/Game/ParagonKwang/Characters/Heroes/Kwang/Meshes/Kwang_GDC",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_AssassinCarbon",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+        "hand_l_offhand": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+      },
+      "levels": [
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_12",
+      "name": "KX-9 Enforcer Security Droid",
+      "archetype": "MeleeFlanker",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_SecurityBlack",
+      "modular_attachments": {},
+      "levels": [
+        1,
+        4,
+        6,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_13",
+      "name": "DT-Heavy Suppression Droid",
+      "archetype": "HeavyDroid",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Melee_Dawn",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_HeavyArmored",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_RotaryBlaster_Z6",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_EnergyBuckler_Droid"
+      },
+      "levels": [
+        5,
+        7,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_14",
+      "name": "Seeker Kamikaze Micro-Droid",
+      "archetype": "ProbeDroid",
+      "tier": "Droid",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Ranged_Dawn",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_KamikazeRed",
+      "modular_attachments": {},
+      "levels": [
+        3,
+        6,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_15",
+      "name": "Syndicate Jetpack Bounty Hunter",
+      "archetype": "BountyHunter",
+      "tier": "Elite",
+      "faction": "BountyHunters",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Skins/Inquisitor/Meshes/Gideon_Inquisitor",
+      "material_instance": "/Game/Materials/Enemies/MI_Bounty_MandoWeathering",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_BountyTVisor",
+        "spine_03_backpack": "/Game/ModularParts/Backpacks/SM_Jetpack_Bounty",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_BountyCarbine_Twin"
+      },
+      "levels": [
+        3,
+        6,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_16",
+      "name": "Beskar-Plate Heavy Mercenary",
+      "archetype": "BountyHunter",
+      "tier": "Elite",
+      "faction": "BountyHunters",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Skins/Inquisitor/Meshes/Gideon_Inquisitor",
+      "material_instance": "/Game/Materials/Enemies/MI_Bounty_BeskarDark",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_BountyArmShield",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_HeavyShotgun_Blaster"
+      },
+      "levels": [
+        4,
+        7,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_17",
+      "name": "Cyber-Marksman Bounty Hunter",
+      "archetype": "Sniper",
+      "tier": "Elite",
+      "faction": "BountyHunters",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Meshes/Gideon",
+      "material_instance": "/Game/Materials/Enemies/MI_Bounty_CyberStealth",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_CyberOptic",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_DisruptorRifle"
+      },
+      "levels": [
+        4,
+        6,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_18",
+      "name": "Felucian Stalker Hound",
+      "archetype": "WildBeast",
+      "tier": "Fauna",
+      "faction": "Wildlife",
+      "verified_base_skeletal_mesh": "/Game/ParagonGrux/Characters/Heroes/Grux/Meshes/Grux",
+      "material_instance": "/Game/Materials/Enemies/MI_Creature_FelucianBio",
+      "modular_attachments": {},
+      "levels": [
+        2,
+        4
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_19",
+      "name": "Dune Sand-Ripper",
+      "archetype": "WildBeast",
+      "tier": "Fauna",
+      "faction": "Wildlife",
+      "verified_base_skeletal_mesh": "/Game/ParagonGrux/Characters/Heroes/Grux/Meshes/Grux",
+      "material_instance": "/Game/Materials/Enemies/MI_Creature_DuneSandPlates",
+      "modular_attachments": {},
+      "levels": [
+        3,
+        6
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_20",
+      "name": "Cryo-Wampa Glacial Ravager",
+      "archetype": "ArmoredBeast",
+      "tier": "Elite",
+      "faction": "Wildlife",
+      "verified_base_skeletal_mesh": "/Game/ParagonGrux/Characters/Heroes/Grux/Skins/Tier_1_5/Chestplate/Meshes/GruxChestplate",
+      "material_instance": "/Game/Materials/Enemies/MI_Creature_CryoFrostFur",
+      "modular_attachments": {},
+      "levels": [
+        7
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_21",
+      "name": "Underworld Acid-Gorger",
+      "archetype": "WildBeast",
+      "tier": "Fauna",
+      "faction": "Wildlife",
+      "verified_base_skeletal_mesh": "/Game/ParagonGrux/Characters/Heroes/Grux/Meshes/Grux",
+      "material_instance": "/Game/Materials/Enemies/MI_Creature_AcidCarapace",
+      "modular_attachments": {},
+      "levels": [
+        1,
+        4,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_22",
+      "name": "Obsidian Armored Behemoth",
+      "archetype": "ArmoredBeast",
+      "tier": "Elite",
+      "faction": "Wildlife",
+      "verified_base_skeletal_mesh": "/Game/ParagonGrux/Characters/Heroes/Grux/Skins/Tier_1_5/Chestplate/Meshes/GruxChestplate",
+      "material_instance": "/Game/Materials/Enemies/MI_Creature_ObsidianPlates",
+      "modular_attachments": {},
+      "levels": [
+        6,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_23",
+      "name": "Dark Side Acolyte — Shadow Blade",
+      "archetype": "DarkAcolyte",
+      "tier": "Elite",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Skins/Tier2/Shogun/Meshes/SM_Countess_Shogun",
+      "material_instance": "/Game/Materials/Enemies/MI_DarkAcolyte_ObsidianCloth",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Blade",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+        "hand_r_weapon": "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03"
+      },
+      "levels": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_24",
+      "name": "Dark Side Acolyte — Force Weaver",
+      "archetype": "DarkAcolyte",
+      "tier": "Elite",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Skins/Tier2/Shogun/Meshes/SM_Countess_Shogun",
+      "material_instance": "/Game/Materials/Enemies/MI_DarkAcolyte_VioletRitual",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Ritual",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+        "hand_r_weapon": "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_02"
+      },
+      "levels": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_25",
+      "name": "Inquisitor Vaelor — The Twin-Arc",
+      "archetype": "Inquisitor",
+      "tier": "Boss",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Bosses/inquisitor_boss/SkeletalMeshes/SK_Inquisitor_NinthSister",
+      "material_instance": "/Game/Materials/Enemies/MI_Inquisitor_Vaelor_CarbonRed",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Vaelor",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+        "hand_r_weapon": "/Game/TripoAssets/Lightsabers/SM_Saber_InquisitorTwinArc"
+      },
+      "levels": [
+        4,
+        7
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_26",
+      "name": "Inquisitor Nyx — The Duelist",
+      "archetype": "Inquisitor",
+      "tier": "Boss",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Bosses/inquisitor_boss/SkeletalMeshes/SK_Inquisitor_NinthSister",
+      "material_instance": "/Game/Materials/Enemies/MI_Inquisitor_Nyx_ChromeCrimson",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Nyx",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+        "hand_r_weapon": "/Game/TripoAssets/Lightsabers/SM_Saber_DuelistCurved",
+        "hand_l_offhand": "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03"
+      },
+      "levels": [
+        6,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_27",
+      "name": "Lord Malakor — Warden of the Vault",
+      "archetype": "MultiPhaseBoss",
+      "tier": "FinalBoss",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Skins/Tier2/Elemental/Meshes/Rampage_Elemental",
+      "material_instance": "/Game/Materials/Enemies/MI_Boss_Malakor_ObsidianGold",
+      "modular_attachments": {
+        "head_helmet": "/Game/TripoAssets/BossParts/SM_CrownHelmet_Malakor",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_SithLord",
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_SithLord",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cape_ChaosCloth_Malakor",
+        "hand_r_weapon": "/Game/TripoAssets/Lightsabers/SM_Saber_CrossguardAncient"
+      },
+      "levels": [
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_28",
+      "name": "Dreadnought Siege Walker MK-IV",
+      "archetype": "MultiPhaseBoss",
+      "tier": "Boss",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Skins/Tier2/Elemental/Meshes/Rampage_Elemental",
+      "material_instance": "/Game/Materials/Enemies/MI_Boss_SiegeWalker_Steel",
+      "modular_attachments": {},
+      "levels": [
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_29",
+      "name": "Imperial Shadow Sniper",
+      "archetype": "Sniper",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Meshes/Gideon",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_ShadowSniper_MatteBlack",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_SniperVisor",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+      },
+      "levels": [
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_30",
+      "name": "Coruscant Shock Trooper",
+      "archetype": "RangedCover",
+      "tier": "Specialist",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_CoruscantShock_Crimson",
+      "modular_attachments": {
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Light",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_BlasterCarbine_E11D"
+      },
+      "levels": [
+        1,
+        2,
+        5,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_31",
+      "name": "Purge Electro-Blade Duelist",
+      "archetype": "ElectroStaff",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/purge_trooper/SkeletalMeshes/SK_PurgeTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_Purge_GoldEdge",
+      "modular_attachments": {
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_PurgeElite",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+        "hand_l_offhand": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+      },
+      "levels": [
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_32",
+      "name": "Arctic Snow-Scout Flanker",
+      "archetype": "MeleeFlanker",
+      "tier": "Trooper",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_ArcticSnow_Frost",
+      "modular_attachments": {
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Light",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_VibroBlade"
+      },
+      "levels": [
+        2,
+        4,
+        7
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_33",
+      "name": "Imperial Shield-Captain",
+      "archetype": "RiotShield",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_ShieldCaptain_Obsidian",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_RiotVisor",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_CommanderCape",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_RiotShield_Imperial",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_ElectroBaton_R"
+      },
+      "levels": [
+        3,
+        5,
+        7,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_34",
+      "name": "Heavy Mortar/Flak Trooper",
+      "archetype": "RangedCover",
+      "tier": "Elite",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Mercenaries/Soldier/SkeletalMeshes/vanguard_Mesh",
+      "material_instance": "/Game/Materials/Enemies/MI_Imperial_FlakHazard_Amber",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_HeavyAssault",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_RocketLauncher_PLX"
+      },
+      "levels": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_35",
+      "name": "BX-Commando Sniper Droid",
+      "archetype": "AssassinDroid",
+      "tier": "Elite",
+      "faction": "Syndicate",
+      "verified_base_skeletal_mesh": "/Game/ParagonKwang/Characters/Heroes/Kwang/Meshes/Kwang_GDC",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_AssassinCommando_Slate",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_SniperRifle_DLT20A"
+      },
+      "levels": [
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_36",
+      "name": "Viper-S Cryo Probe Droid",
+      "archetype": "ProbeDroid",
+      "tier": "Droid",
+      "faction": "Empire",
+      "verified_base_skeletal_mesh": "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Ranged_Dawn",
+      "material_instance": "/Game/Materials/Enemies/MI_Droid_ProbeCryo_IceBlue",
+      "modular_attachments": {},
+      "levels": [
+        2,
+        5,
+        7,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_37",
+      "name": "Syndicate Stim-Berserker",
+      "archetype": "MeleeFlanker",
+      "tier": "Elite",
+      "faction": "Syndicate",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Imperial/scout_trooper/SkeletalMeshes/SK_ScoutTrooper",
+      "material_instance": "/Game/Materials/Enemies/MI_Syndicate_Berserker_RustGreen",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_R",
+        "hand_l_offhand": "/Game/ModularParts/Weapons/SM_VibroPlasmaBlade_L"
+      },
+      "levels": [
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_38",
+      "name": "Moraband Sith Marauder",
+      "archetype": "DarkAcolyte",
+      "tier": "Elite",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Skins/Tier2/Shogun/Meshes/SM_Countess_Shogun",
+      "material_instance": "/Game/Materials/Enemies/MI_DarkAcolyte_Moraband_CrimsonAsh",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Mask_DarkAcolyte_Blade",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Robe_ChaosCloth_Dark",
+        "hand_r_weapon": "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_03",
+        "hand_l_offhand": "/Game/ImportedAssets/Weapons/Lightsabers/SM_Lightsaber_02"
+      },
+      "levels": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_39",
+      "name": "Tython Ancient Sentinel Construct",
+      "archetype": "HeavyDroid",
+      "tier": "Elite",
+      "faction": "AncientOrder",
+      "verified_base_skeletal_mesh": "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Melee_Dawn",
+      "material_instance": "/Game/Materials/Enemies/MI_Construct_TythonStoneGold",
+      "modular_attachments": {
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_ElectroPike_Long",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_EnergyBuckler_Droid"
+      },
+      "levels": [
+        3,
+        6,
+        9,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_NEW_40",
+      "name": "Grand Inquisitor Echo",
+      "archetype": "Inquisitor",
+      "tier": "Boss",
+      "faction": "Inquisition",
+      "verified_base_skeletal_mesh": "/Game/ImportedAssets/Enemies/Bosses/inquisitor_boss/SkeletalMeshes/SK_Inquisitor_NinthSister",
+      "material_instance": "/Game/Materials/Enemies/MI_Inquisitor_GrandEcho_SpectralWhiteRed",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_Inquisitor_Vaelor",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+        "clavicle_r_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Inquisitor",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cape_ChaosCloth_Malakor",
+        "hand_r_weapon": "/Game/TripoAssets/Lightsabers/SM_Saber_InquisitorTwinArc"
+      },
+      "levels": [
+        8,
+        10
+      ],
+      "tripo_credits_spent": 0
+    },
+    {
+      "id": "ENM_MB_01",
+      "name": "Zaruk Spore-Hunter (Felucia Jetpack Bounty Hunter)",
+      "archetype": "BountyHunter",
+      "tier": "MiniBoss",
+      "faction": "Bounty Hunters Guild",
+      "verified_base_skeletal_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Skins/Tier1/Count_RedRevo/Meshes/SM_Countess_RedRevo",
+      "material_instance": "/Game/Materials/Enemies/MI_BountyHunter_Zaruk_SporeGreenToxic",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_BountyTVisor",
+        "spine_03_backpack": "/Game/ModularParts/Backpacks/SM_Jetpack_Bounty",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_BountyCarbine_Twin"
+      },
+      "levels": [
+        3
+      ],
+      "tripo_credits_spent": 0,
+      "bounty_hunter_encounter": {
+        "level_number": 3,
+        "level_id": "L03_Felucia",
+        "base_mesh": "/Game/ParagonCountess/Characters/Heroes/Countess/Skins/Tier1/Count_RedRevo/Meshes/SM_Countess_RedRevo",
+        "spawn_marker_tag": "BossSpawn_MB_01_Felucia"
+      }
+    },
+    {
+      "id": "ENM_MB_02",
+      "name": "Vex Kryo-Sniper (Ilum Cyber-Marksman Bounty Hunter)",
+      "archetype": "BountyHunter",
+      "tier": "MiniBoss",
+      "faction": "Bounty Hunters Guild",
+      "verified_base_skeletal_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Skins/Undertow/Meshes/Gideon_Undertow",
+      "material_instance": "/Game/Materials/Enemies/MI_BountyHunter_Vex_CryoFrostBlue",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_CyberOptic",
+        "spine_03_backpack": "/Game/ModularParts/Armor/SM_Cloak_CamoHood",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_DisruptorRifle"
+      },
+      "levels": [
+        6
+      ],
+      "tripo_credits_spent": 0,
+      "bounty_hunter_encounter": {
+        "level_number": 6,
+        "level_id": "L06_Ilum",
+        "base_mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Skins/Undertow/Meshes/Gideon_Undertow",
+        "spawn_marker_tag": "BossSpawn_MB_02_Ilum"
+      }
+    },
+    {
+      "id": "ENM_MB_03",
+      "name": "Brakka Ironhide (Beskar Heavy Bounty Hunter)",
+      "archetype": "BountyHunter",
+      "tier": "MiniBoss",
+      "faction": "Bounty Hunters Guild",
+      "verified_base_skeletal_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage",
+      "material_instance": "/Game/Materials/Enemies/MI_BountyHunter_Brakka_BeskarAshRed",
+      "modular_attachments": {
+        "head_helmet": "/Game/ModularParts/Helmets/SM_Helmet_BountyHeavy",
+        "clavicle_l_pauldron": "/Game/ModularParts/Armor/SM_Pauldron_Heavy",
+        "hand_l_offhand": "/Game/ModularParts/Shields/SM_BountyArmShield",
+        "hand_r_weapon": "/Game/ModularParts/Weapons/SM_HeavyShotgun_Blaster"
+      },
+      "levels": [
+        9
+      ],
+      "tripo_credits_spent": 0,
+      "bounty_hunter_encounter": {
+        "level_number": 9,
+        "level_id": "L09_Tython",
+        "base_mesh": "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage",
+        "spawn_marker_tag": "BossSpawn_MB_03_Tython"
+      }
+    }
+  ]
+}

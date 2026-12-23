@@ -1,0 +1,582 @@
+{
+    "SchemaVersion":  "1.0",
+    "ProjectName":  "StarWarsUE59",
+    "CampaignTitle":  "Star Wars: Ash of the Archive",
+    "bAllChaptersUnlockedByDefault":  true,
+    "TotalChapters":  10,
+    "Levels":  [
+                   {
+                       "ChapterNumber":  1,
+                       "ChapterId":  "L01_Bracca",
+                       "LevelName":  "Cenizas del Desguace",
+                       "MapPath":  "/Game/Maps/L01_Bracca_Scrapyard",
+                       "PlanetName":  "Bracca",
+                       "Biome":  "Industrial Shipbreaking Yard / Acid Rain Night",
+                       "MountType":  "None",
+                       "MountAssetId":  "",
+                       "SpawnTag":  "Spawn_L01_ScrapyardIntro",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L01_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Bracca_AcidRain_AmberGuides",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  115,
+                                              "MaxForce":  115,
+                                              "StimCount":  2,
+                                              "SkillPointsGranted":  0
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush"
+                                             ],
+                       "BossName":  "Sargento-Comandante Drax",
+                       "BossArchetype":  "ElectroStaff_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  0,
+                                                   "Holocrons":  1,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  1
+                                               },
+                       "BriefingText":  "Tras cinco años oculto como desguazador en Bracca, la Inquisición detecta la Llave-Holocrón de Kaelen Varr. Enciende tu sable de luz, escapa del cementerio de naves bajo la lluvia ácida y aborda la Aegis-9."
+                   },
+                   {
+                       "ChapterNumber":  2,
+                       "ChapterId":  "L02_Bogano",
+                       "LevelName":  "La Aguja Sumergida",
+                       "MapPath":  "/Game/Maps/L02_Bogano_SunkenSpire",
+                       "PlanetName":  "Bogano",
+                       "Biome":  "Wind-Swept Limestone Mesas / Sunken Jedi Ruins",
+                       "MountType":  "BiologicalCreature",
+                       "MountAssetId":  "Mount_Bio_Korrak",
+                       "SpawnTag":  "Spawn_L02_AegisLandingPad",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L02_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Bogano_GoldenSunbeams_CyanKyber",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  130,
+                                              "MaxForce":  130,
+                                              "StimCount":  3,
+                                              "SkillPointsGranted":  2
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "ForcePush",
+                                                 "WallRun",
+                                                 "ForcePull",
+                                                 "BioMountRiding"
+                                             ],
+                       "BossName":  "Guardián Constructo MK-IV",
+                       "BossArchetype":  "HeavyConstruct_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  1,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  1
+                                               },
+                       "BriefingText":  "Aterriza en las mesetas de Bogano, domestica a una montura biológica Korrak para cruzar los cañones y recupera el primer nodo del Archivo Kyber oculto en la Aguja Sumergida."
+                   },
+                   {
+                       "ChapterNumber":  3,
+                       "ChapterId":  "L03_Felucia",
+                       "LevelName":  "Dosel Bioluminiscente",
+                       "MapPath":  "/Game/Maps/L03_Felucia_BiolumeCanopy",
+                       "PlanetName":  "Felucia",
+                       "Biome":  "Bioluminescent Fungal Jungle / Canopy Swamps",
+                       "MountType":  "BiologicalCreature",
+                       "MountAssetId":  "Mount_Bio_Vexar",
+                       "SpawnTag":  "Spawn_L03_CanopyOutpost",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L03_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Felucia_BioluminescentCanopy_Teal",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  145,
+                                              "MaxForce":  145,
+                                              "StimCount":  3,
+                                              "SkillPointsGranted":  5
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "BioMountRiding",
+                                                 "DoubleBladedDeflect"
+                                             ],
+                       "BossName":  "Apex Rancor-Fúngico Maw-Spore",
+                       "BossArchetype":  "ArmoredBeast_MultiPhaseBoss",
+                       "MiniBoss":  {
+                                        "EnemyId":  "ENM_MB_01",
+                                        "Name":  "Zaruk Spore-Hunter (Felucia Jetpack Bounty Hunter)",
+                                        "Archetype":  "BountyHunter_MiniBoss",
+                                        "Phases":  2,
+                                        "ExtraTripoCredits":  0
+                                    },
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  1
+                                               },
+                       "BriefingText":  "Infíltrate en las selvas verticales de Felucia a lomos del Vexar, repara el emisor secundario para dominar la postura Double-Bladed y rescata el segundo nodo antes de que el Imperio arrase el dosel."
+                   },
+                   {
+                       "ChapterNumber":  4,
+                       "ChapterId":  "L04_Lothal",
+                       "LevelName":  "La Fundición Imperial",
+                       "MapPath":  "/Game/Maps/L04_Lothal_ImperialFoundry",
+                       "PlanetName":  "Lothal",
+                       "Biome":  "Industrial Steppe / Plasma Foundry Complex",
+                       "MountType":  "RepulsorSpeeder",
+                       "MountAssetId":  "Mount_Speeder_Valkyrie7",
+                       "SpawnTag":  "Spawn_L04_SteppeOverlook",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L04_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Lothal_PlasmaFoundry_OrangeSteppe",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  160,
+                                              "MaxForce":  160,
+                                              "StimCount":  4,
+                                              "SkillPointsGranted":  7
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "SpeederPiloting"
+                                             ],
+                       "BossName":  "AT-ST Experimental Ironclad-9",
+                       "BossArchetype":  "HeavyVehicle_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "Roba un Speeder Repulsor Valkyrie-7 en las llanuras de Lothal, burla los convoyes imperiales a máxima velocidad, despierta el poder Force Slow y recupera el tercer nodo dentro de la Fundición 7."
+                   },
+                   {
+                       "ChapterNumber":  5,
+                       "ChapterId":  "L05_Tatooine",
+                       "LevelName":  "Persecución en el Mar de Dunas",
+                       "MapPath":  "/Game/Maps/L05_Tatooine_DuneSeaChase",
+                       "PlanetName":  "Tatooine",
+                       "Biome":  "Twin-Sun Dune Sea / Red Sandstone Canyons",
+                       "MountType":  "RepulsorSpeeder",
+                       "MountAssetId":  "Mount_Speeder_Valkyrie7",
+                       "SpawnTag":  "Spawn_L05_BeggarsCanyonRidge",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L05_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Tatooine_TwinSun_RedSandstone",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  175,
+                                              "MaxForce":  175,
+                                              "StimCount":  4,
+                                              "SkillPointsGranted":  10
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "SpeederPiloting",
+                                                 "DualWieldAutoParry"
+                                             ],
+                       "BossName":  "La Décima Hermana (Veyra Korr)",
+                       "BossArchetype":  "Inquisitor_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "La Décima Hermana ha tendido una emboscada en el Cañón del Mendigo. Pilota el Valkyrie-7 bajo el fuego de cazas TIE, domina la postura Dual-Wield y enfréntate a tu perseguidora en un duelo decisivo."
+                   },
+                   {
+                       "ChapterNumber":  6,
+                       "ChapterId":  "L06_Ilum",
+                       "LevelName":  "El Glaciar Fracturado",
+                       "MapPath":  "/Game/Maps/L06_Ilum_ShatteredGlacier",
+                       "PlanetName":  "Ilum",
+                       "Biome":  "Shattered Sapphire Glacier / Kyber Crystal Caverns",
+                       "MountType":  "BiologicalCreature",
+                       "MountAssetId":  "Mount_Bio_Boreal",
+                       "SpawnTag":  "Spawn_L06_GlacierCamp",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L06_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Ilum_SapphireGlacier_KyberCaverns",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  190,
+                                              "MaxForce":  190,
+                                              "StimCount":  5,
+                                              "SkillPointsGranted":  12
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "ForceSlam",
+                                                 "BioMountRiding"
+                                             ],
+                       "BossName":  "Wampa Alfa Blindada Kryo-Fang",
+                       "BossArchetype":  "ArmoredBeast_MultiPhaseBoss",
+                       "MiniBoss":  {
+                                        "EnemyId":  "ENM_MB_02",
+                                        "Name":  "Vex Kryo-Sniper (Ilum Cyber-Marksman Bounty Hunter)",
+                                        "Archetype":  "BountyHunter_MiniBoss",
+                                        "Phases":  2,
+                                        "ExtraTripoCredits":  0
+                                    },
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "Con tu cristal Kyber agrietado, cabalga el Boreal a través de las ventiscas de Ilum, desbloquea Force Slam y forja un nuevo cristal antes de que las excavadoras de Lord Malakor colapsen las cavernas."
+                   },
+                   {
+                       "ChapterNumber":  7,
+                       "ChapterId":  "L07_Dathomir",
+                       "LevelName":  "El Cañón de Sangre",
+                       "MapPath":  "/Game/Maps/L07_Dathomir_BloodCanyon",
+                       "PlanetName":  "Dathomir",
+                       "Biome":  "Crimson Basalt Canyons / Emerald Mist Swamps",
+                       "MountType":  "BiologicalCreature",
+                       "MountAssetId":  "Mount_Bio_Siltback",
+                       "SpawnTag":  "Spawn_L07_MistMarshLanding",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L07_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Dathomir_CrimsonBasalt_EmeraldMist",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield",
+                                                                   "Crossguard"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  205,
+                                              "MaxForce":  205,
+                                              "StimCount":  5,
+                                              "SkillPointsGranted":  15
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "ForceSlam",
+                                                 "CrossguardGuardBreak"
+                                             ],
+                       "BossName":  "Acólito Oscuro Vaelis",
+                       "BossArchetype":  "DarkAcolyte_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "Cruza los pantanos venenosos de Dathomir sobre el anfibio Siltback, desbloquea la devastadora postura Crossguard y purifica el sexto nodo antes de que los Acólitos Oscuros corrompan la red Kyber."
+                   },
+                   {
+                       "ChapterNumber":  8,
+                       "ChapterId":  "L08_Corellia",
+                       "LevelName":  "Dique Seco Orbital",
+                       "MapPath":  "/Game/Maps/L08_Corellia_OrbitalDrydock",
+                       "PlanetName":  "Corellia",
+                       "Biome":  "Upper-Atmosphere Orbital Shipyard / Partial Gravity",
+                       "MountType":  "RepulsorSpeeder",
+                       "MountAssetId":  "Mount_Speeder_Valkyrie7",
+                       "SpawnTag":  "Spawn_L08_DrydockAirlock12",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L08_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Corellia_OrbitalDrydock_Sunlit",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield",
+                                                                   "Crossguard"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  220,
+                                              "MaxForce":  220,
+                                              "StimCount":  6,
+                                              "SkillPointsGranted":  17
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForceSlow",
+                                                 "ForceSlam",
+                                                 "ForceDashAir",
+                                                 "SpeederPiloting"
+                                             ],
+                       "BossName":  "Krall-09 y Escuadrón Asesino",
+                       "BossArchetype":  "BountyHunter_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "Acopla en secreto en los astilleros orbitales de Corellia, pilota el Valkyrie-7 sobre el casco de un Destructor en construcción, domina el Force Dash aéreo y derrota al sindicato de Krall-09."
+                   },
+                   {
+                       "ChapterNumber":  9,
+                       "ChapterId":  "L09_Moraband",
+                       "LevelName":  "Catacumbas de Obsidiana",
+                       "MapPath":  "/Game/Maps/L09_Moraband_SithCatacombs",
+                       "PlanetName":  "Moraband",
+                       "Biome":  "Volcanic Black-Sand Valley / Ancient Sith Catacombs",
+                       "MountType":  "None",
+                       "MountAssetId":  "",
+                       "SpawnTag":  "Spawn_L09_ValleyThreshold",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L09_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Moraband_ObsidianDark_SaberLit",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1",
+                                          "DL_Boss_Arena_State2"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield",
+                                                                   "Crossguard"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  235,
+                                              "MaxForce":  235,
+                                              "StimCount":  6,
+                                              "SkillPointsGranted":  20
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "ForceSlam",
+                                                 "ForceDashAir",
+                                                 "MidComboStanceSwitch"
+                                             ],
+                       "BossName":  "Espectro de Darth Velor",
+                       "BossArchetype":  "SithSpecter_MultiPhaseBoss",
+                       "MiniBoss":  {
+                                        "EnemyId":  "ENM_MB_03",
+                                        "Name":  "Brakka Ironhide (Beskar Heavy Bounty Hunter)",
+                                        "Archetype":  "BountyHunter_MiniBoss",
+                                        "Phases":  2,
+                                        "ExtraTripoCredits":  0
+                                    },
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  2
+                                               },
+                       "BriefingText":  "Desciende en solitario a las catacumbas de Moraband guiado únicamente por el brillo de tu sable, resiste la tentación del Lado Oscuro y recupera los nodos 8 y 9 enfrentando al Espectro de Darth Velor."
+                   },
+                   {
+                       "ChapterNumber":  10,
+                       "ChapterId":  "L10_Tython",
+                       "LevelName":  "La Ciudadela Kyber",
+                       "MapPath":  "/Game/Maps/L10_Tython_KyberCitadel",
+                       "PlanetName":  "Tython",
+                       "Biome":  "Mystic Storm Mountains / Floating Kyber Citadel",
+                       "MountType":  "Both",
+                       "MountAssetId":  "Mount_Bio_Korrak|Mount_Speeder_Valkyrie7",
+                       "SpawnTag":  "Spawn_L10_StormRidgeAssault",
+                       "bAlwaysUnlocked":  true,
+                       "IntroSequencePath":  "/Game/Cinematics/LS_L10_Intro",
+                       "RecommendedLightingProfile":  "Lumen_Tython_StormGoldenShafts_KyberCoreGI",
+                       "DataLayers":  [
+                                          "DL_Geo_Base",
+                                          "DL_Lighting_Narrative",
+                                          "DL_Mount_Zone",
+                                          "DL_Encounters_PhaseA",
+                                          "DL_Encounters_PhaseB",
+                                          "DL_Cinematic_Intro",
+                                          "DL_Boss_Arena_State1",
+                                          "DL_Boss_Arena_State2"
+                                      ],
+                       "InitialLoadout":  {
+                                              "SaberStances":  [
+                                                                   "Single",
+                                                                   "Double-Bladed",
+                                                                   "Dual-Wield",
+                                                                   "Crossguard"
+                                                               ],
+                                              "DefaultStance":  "Single",
+                                              "KyberColor":  "Blue",
+                                              "MaxHealth":  250,
+                                              "MaxForce":  250,
+                                              "StimCount":  6,
+                                              "SkillPointsGranted":  22
+                                          },
+                       "UnlockedAbilities":  [
+                                                 "SaberAttackCombo",
+                                                 "BlockAndPerfectParry",
+                                                 "StepDodgeAndRoll",
+                                                 "WallRun",
+                                                 "ForcePush",
+                                                 "ForcePull",
+                                                 "ForceSlow",
+                                                 "ForceSlam",
+                                                 "ForceDashAir",
+                                                 "MidComboStanceSwitch",
+                                                 "BioMountRiding",
+                                                 "SpeederPiloting"
+                                             ],
+                       "BossName":  "Lord Malakor, El Inquisidor Archivista",
+                       "BossArchetype":  "Inquisitor_MultiPhaseBoss",
+                       "CollectiblesSummary":  {
+                                                   "ArchiveNodes":  1,
+                                                   "Holocrons":  2,
+                                                   "Relics":  2,
+                                                   "ForceEchoes":  3
+                                               },
+                       "BriefingText":  "El asalto final en el mundo natal de los Jedi. Combina montura biológica, Speeder bajo bombardeo orbital, parkour maestro y las cuatro posturas de sable para derrotar a Lord Malakor y restaurar el Archivo Kyber."
+                   }
+               ]
+}

@@ -1,0 +1,52 @@
+=== PROMPT ADICIONAL DE CONTINUIDAD Y ENTORNO PREPARADO (UE 5.9 — STAR WARS: ASH OF THE ARCHIVE) ===
+
+IMPORTANTE — PROTOCOLO DE ESPERA AUTOMÁTICA ANTES DE EMPEZAR:
+1. Antes de modificar archivos en Unreal Engine 5.9, verifica si existe el archivo bandera:
+   `C:\Proyectos\El juego definitivo\READY_FOR_NEXT_AGENT.flag`
+2. Si ese archivo TODAVÍA NO EXISTE (porque Epic Games Launcher sigue descargando packs en `C:\ProgramData\Epic\EpicGamesLauncher\VaultCache` y el agente anterior está haciendo la importación final):
+   - NO empieces a tocar `Content/` ni abras UE 5.9 todavía.
+   - Programa un cronómetro automático con `schedule` (`CronExpression: "*/15 * * * *"`, `MaxIterations: 24`) para volver a verificar cada 15 minutos hasta que exista `C:\Proyectos\El juego definitivo\READY_FOR_NEXT_AGENT.flag` (o hasta que `VaultCache` lleve más de 15 minutos sin ninguna escritura nueva y `UnrealEditor.exe` esté cerrado).
+   - Apenas se cumpla esa condición, cancela el cronómetro y comienza la construcción completa del juego.
+
+---
+
+1. LECTURA OBLIGATORIA ANTES DE ACTUAR (BIBLIA COMPLETA EN DISCO):
+El proyecto base, la arquitectura, el código C++ compilado, el guión completo de 10 actos y toda la documentación YA ESTÁN PREPARADOS en `C:\Proyectos\El juego definitivo\`.
+Lee primero obligatoriamente:
+- `C:\Proyectos\El juego definitivo\Docs\09_Master_Handoff_Prompt_And_Complete_Game_Script.md` (588 líneas: contiene el GUIÓN COMPLETO Y EXTENSO de los 10 niveles con diálogos, descripciones vívidas de cada ambiente, inventario exacto de esta PC, manual de uso de todos los packs de Fab/Epic y la guía detallada del MetaHuman).
+- `C:\Proyectos\El juego definitivo\Data\Levels_1_To_10.json` (10 planetas/capítulos con Selector Directo 1–10 siempre desbloqueado).
+- `C:\Proyectos\El juego definitivo\Data\Enemies_Catalog.json` (45 enemigos: 5 existentes conservados + 40 nuevos modulares a 0 cr extra).
+- `C:\Proyectos\El juego definitivo\Docs\04_Tripo_2900_Credit_Budget_Plan.md` (presupuesto estricto ≤ 2,945 créditos Tripo AI).
+- `C:\Proyectos\El juego definitivo\Docs\05_MetaHuman_4K8K_Lookdev_And_Animation_Pipeline.md` (lookdev 4K/8K y pipeline de animación).
+
+---
+
+2. LO QUE YA ESTÁ LISTO Y COMPILADO EN ESTA PC (NO RECREAR DESDE CERO):
+- Motor: **Unreal Engine 5.9** (`C:\Program Files\Epic Games\UE_5.9`, GUID `{6AC41AAD-4FC5-BDF2-F440-E490EA8F79BD}`) + **Visual Studio Community 2026** (`MSVC 14.52`).
+- Proyecto C++ **YA COMPILADO CON 0 ERRORES**: `C:\Proyectos\El juego definitivo\StarWarsUE59.uproject` (con enlace directo en `C:\Users\lucma\Documents\Unreal Projects\StarWarsUE59` y `UnrealEditor-StarWarsUE59.dll` generado).
+- 36 archivos C++ ya escritos y compilados bajo `Source\StarWarsUE59\` (Combate con Sable + Root Motion + Parry 180ms + Hitstop `0.05x/0.06s`, Poderes de la Fuerza, Monturas biológicas y Speeder Repulsor, IA de 15 arquetipos para 45 enemigos + Jefes 3 fases, `JediAnimInstance` + `AnimNotifyState_SaberTrace`, VFX Niagara, Audio MetaSounds + Quartz, Árbol de Habilidades 3 ramas, Menú Principal + Selector Directo 1–10, HUD minimalista y `DiegeticTutorialWidget` con **pausa táctica real ante ataque entrante** `TriggerAttackPauseTutorial`).
+- 20 plugins nativos UE 5.9 ya habilitados en `.uproject` (MetaHuman, ControlRig, PoseSearch, MotionTrajectory, ChaosCloth, Niagara, MetaSound, EnhancedInput, GameplayAbilities, CommonUI, MLDeformerFramework, RigLogic, Chooser, MotionWarping, AnimationWarping, AnimationLocomotionLibrary, PythonScriptPlugin, EditorScriptingUtilities).
+- Assets existentes reutilizables (0 créditos de Tripo):
+  * `C:\Proyectos\Jedi\public\models\` (5 enemigos existentes, 4 sables, 2 naves, 34 módulos Sci-Fi — importar con `Tools\import_existing_assets.py`).
+  * `C:\Proyectos\Animaciones AAA\` (6 clips largos MP4, 10 acciones MP4 + `mocap_json` + `.blend`, 8 `.blend` Tripo — retargetear con IK Rig).
+  * `C:\Proyectos\Audio_SFX\Sonniss_GDC2026\` (las 5 partes 100% descomprimidas) + `Content\Essential_Foosteps_SK\` (521 archivos) → USAR PARA TODOS LOS SFX. **Reservar ElevenLabs EXCLUSIVAMENTE para voces/diálogos principales.**
+  * `C:\Proyectos\El juego definitivo\ExternalAssets\PolyHaven_4K\` (20 mapas PBR 4K CC0: `brown_leather`, `denim_fabric`, `blue_metal_plate`, `aerial_mud_1`).
+  * `Content\Fab\Megascans\Surfaces\` (`Fresh_Snow`, `Ice_Wall`, `Icelandic_Rock_Cliff`, `Volcanic_Stone_Wall`, `Rusty_Metal_Sheet`, `Dirt_Ground`).
+  * Packs de Fab/Epic en `Content\` y `Documents\Unreal Projects\`: `GameAnimationSample` (GASP Motion Matching + Manny/Quinn base), `ScifiHallway`, `DarkRuinsMegascansSample`, `ElectricDreamsEnv`, `LyraStarterGame`, `MedievalVillageMegascansSample` (usar SOLO bosque/rocas/piedras, IGNORAR casas medievales), `RuralAustralia` (usar SOLO rocas/arena/cañones rojos, IGNORAR carreteras y postes), `Paragon` (Kwang, Countess, Gideon, Grux, Rampage, Minions), `Perfect Fire VFX`, `DeadBodies_Poses_nikoff` (Ecos de la Fuerza), `DynamicFalling`, `60 Finger Poses`.
+
+---
+
+3. ESPECIFICACIÓN EXACTA DEL PROTAGONISTA METAHUMAN (KAELEN VARR):
+Usa la imagen de referencia adjunta (también guardada en `C:\Proyectos\El juego definitivo\Docs\Reference\Protagonist_Reference.jpg`) como base visual EXACTA para crear el MetaHuman nativo en UE 5.9, aplicando OBLIGATORIAMENTE estas 3 reglas:
+1. **SIN BARBA (Totalmente afeitado):** Eliminar por completo la barba y el *stubble* de la foto de referencia. Rostro juvenil limpio y firme con poros 8K y SSS calibrado a luz solar y brillo del sable.
+2. **OJOS CELESTES OSCURO:** Iris azul cielo profundo / celeste oscuro, córnea húmeda (`IOR 1.376`, `Roughness 0.02`), estroma radial con POM y *tear line*.
+3. **PERSONALIDAD Y COMPORTAMIENTO EXACTO DE CAL KESTIS EN *STAR WARS JEDI: FALLEN ORDER*:** Padawan superviviente de la Orden 66, **valiente, decidido y solitario** (NO tímido ni nervioso). Mirada directa y concentrada, determinación serena, peso emocional contenido al explorar ruinas Jedi solo, calidez genuina con su droide compañero `K4-L`, y lenguaje corporal atlético/ágil en parkour, combate y encendido del sable.
+- **Vestimenta PBR 4K fiel a la foto:** Cabello corto ondulado castaño arenoso/cobrizo despeinado con flequillo (Groom Strands reales); chaleco asimétrico verde oliva/carbón con paneles acanalados y correa diagonal de cuero marrón desde el hombro derecho; camiseta verde-gris de mangas remangadas mostrando venas/tendones en antebrazos; muñequera de cuero en antebrazo derecho; cinturón utilitario marrón tachonado con hebilla metálica; funda de sable en muslo izquierdo (`Saber_HolsterLeftThigh`); pantalones cargo azul marino/carbón gastados con rodilleras redondas; botas altas oscuras con hebillas. Equipar con **RigLogic + MetaHuman Animator**, **ML Deformer** (`< 0.35 ms`), **Chaos Panel Cloth** y `MPC_EnvironmentWeather` (lluvia, barro, polvo, ceniza).
+
+---
+
+4. REGLAS ESTRICTAS DE EJECUCIÓN:
+- **Presupuesto Tripo AI:** NUNCA superar **2,945 créditos** (0 créditos en terrenos, rocas, vegetación o cuerpos humanos completos).
+- **Motor:** Todo en tiempo real dentro de UE 5.9 (Lumen, Nanite, Sequencer con Cine Camera Actor, Niagara, MetaSounds + Quartz — cero videos pregrabados por IA).
+- **Calidad:** Cada entregable debe pasar auditoría estricta comparada contra *Star Wars Jedi: Survivor* y superarlo en fluidez, detalle 4K/8K, combate anti-tunneling, monturas (4 biológicas + Speeder Repulsor) y Selector Directo de Niveles 1–10.
+- **Comienza leyendo `Docs\09_Master_Handoff_Prompt_And_Complete_Game_Script.md`** y ejecuta la construcción por fases verificables en UE 5.9 (sin abrir/bloquear archivos mientras Epic siga descargando).

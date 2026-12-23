@@ -1,0 +1,37 @@
+# Unreal Engine 5.9
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+Build_Final/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+# Downloaded asset packs / huge binaries
+Content/Paragon*/
+Content/RuralAustralia/
+Content/Fab/
+Content/DarkRuins*/
+Content/GameAnimationSample*/
+Content/ScifiHallway*/
+Content/Essential_Foosteps_SK*/
+ExternalAssets/
+*.pak
+*.ucas
+*.utoc
+*.zip
+*.7z
+*.rar
+READY_FOR_NEXT_AGENT.flag
+# Binary .uasset/.umap project content kept local (Git LFS recommended later)
+Content/
+
