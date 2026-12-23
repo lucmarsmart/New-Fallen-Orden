@@ -1,4 +1,4 @@
-# 11 — Build & Packaging Checklist (UE 5.9, Win64)
+﻿# 11 — Build & Packaging Checklist (UE 5.9, Win64)
 
 Project: `C:\Proyectos\El juego definitivo\StarWarsUE59.uproject`
 Output: `C:\Proyectos\El juego definitivo\Build_Final\` (git-ignored)
@@ -14,7 +14,7 @@ Output: `C:\Proyectos\El juego definitivo\Build_Final\` (git-ignored)
 
 ## 1. Map cook list (L00 + L01–L10)
 ```
-/Game/Maps/L00_Aegis9_Hub
+/Game/Maps/L00_MainMenu_Sanctuary
 /Game/Maps/L01_Bracca_Scrapyard
 /Game/Maps/L02_Bogano_SunkenSpire
 /Game/Maps/L03_Felucia_BiolumeCanopy
@@ -26,7 +26,7 @@ Output: `C:\Proyectos\El juego definitivo\Build_Final\` (git-ignored)
 /Game/Maps/L09_Moraband_SithCatacombs
 /Game/Maps/L10_Tython_KyberCitadel
 ```
-> Confirm the exact L00 map name against `Content/Maps` before cooking (L01–L10 names come from `Data/Levels_1_To_10.json`). Also confirm the main-menu map is set in `Config/DefaultEngine.ini`.
+> Also cook `/Game/Maps/L00_Transition` (TransitionMap); L00 name per `Config/DefaultEngine.ini` GameDefaultMap (L01–L10 names come from `Data/Levels_1_To_10.json`). Also confirm the main-menu map is set in `Config/DefaultEngine.ini`.
 
 ## 2. BuildCookRun — Development
 ```powershell
@@ -35,7 +35,7 @@ $UE = "C:\Program Files\Epic Games\UE_5.9"
   -project="C:\Proyectos\El juego definitivo\StarWarsUE59.uproject" `
   -noP4 -platform=Win64 -clientconfig=Development -serverconfig=Development `
   -build -cook -stage -pak -archive -compressed -utf8output -unattended -nosplash `
-  -map="L00_Aegis9_Hub+L01_Bracca_Scrapyard+L02_Bogano_SunkenSpire+L03_Felucia_BiolumeCanopy+L04_Lothal_ImperialFoundry+L05_Tatooine_DuneSeaChase+L06_Ilum_ShatteredGlacier+L07_Dathomir_BloodCanyon+L08_Corellia_OrbitalDrydock+L09_Moraband_SithCatacombs+L10_Tython_KyberCitadel" `
+  -map="L00_MainMenu_Sanctuary+L01_Bracca_Scrapyard+L02_Bogano_SunkenSpire+L03_Felucia_BiolumeCanopy+L04_Lothal_ImperialFoundry+L05_Tatooine_DuneSeaChase+L06_Ilum_ShatteredGlacier+L07_Dathomir_BloodCanyon+L08_Corellia_OrbitalDrydock+L09_Moraband_SithCatacombs+L10_Tython_KyberCitadel" `
   -archivedirectory="C:\Proyectos\El juego definitivo\Build_Final\Dev" `
   *> "C:\Proyectos\El juego definitivo\Build_Final\buildcookrun_dev.log"
 ```
@@ -89,3 +89,4 @@ If > 2 GB, use `7z a -tzip` (Compress-Archive limit) and split ≤ 25 GB parts f
 ## 8. Rollback / failure notes
 - Cook failure: read `Saved\Logs\Cook-*.log` and the first `Error:` line in the RunUAT log; fix, re-run.
 - Never commit `Build_Final/`, `Saved/`, `Intermediate/`, or `Content/` (see `.gitignore`).
+
