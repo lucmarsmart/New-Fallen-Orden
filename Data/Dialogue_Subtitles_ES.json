@@ -1,0 +1,515 @@
+{
+    "schema_version":  "1.0",
+    "project":  "StarWarsUE59",
+    "language":  "es",
+    "source":  "Docs/09_Master_Handoff_Prompt_And_Complete_Game_Script.md (lines cited in \u0027src_line\u0027); bounty hunter taunts are new, original text",
+    "audio_policy":  {
+                         "elevenlabs_credits_spent":  0,
+                         "default_voice_status":  "subtitle_only",
+                         "note":  "All cues ship as subtitles only. Fill \u0027elevenlabs_voice_slot\u0027 state to \u0027rendered\u0027 only when a VO is generated; SFX never use ElevenLabs credits (use CC0/MetaSounds)."
+                     },
+    "speakers":  {
+                     "KAELEN":  {
+                                    "name":  "Kaelen Varr",
+                                    "tone":  "Cal Kestis (Fallen Order): valiente, decidido, solitario, sereno; cálido con K4-L",
+                                    "elevenlabs_voice_slot":  "EL_SLOT_KAELEN"
+                                },
+                     "SERA":  {
+                                  "name":  "Sera Vance",
+                                  "tone":  "contrabandista pragmática, irónica, leal",
+                                  "elevenlabs_voice_slot":  "EL_SLOT_SERA"
+                              },
+                     "VEYRA":  {
+                                   "name":  "Veyra Korr (La Décima Hermana)",
+                                   "tone":  "fría, burlona, amarga",
+                                   "elevenlabs_voice_slot":  "EL_SLOT_VEYRA"
+                               },
+                     "MALAKOR":  {
+                                     "name":  "Lord Malakor",
+                                     "tone":  "grave, culto, quebrado",
+                                     "elevenlabs_voice_slot":  "EL_SLOT_MALAKOR"
+                                 },
+                     "TAHL":  {
+                                  "name":  "Maestro Orin Tahl (holograma)",
+                                  "tone":  "sabio, cálido, grave",
+                                  "elevenlabs_voice_slot":  "EL_SLOT_TAHL"
+                              },
+                     "ENM_MB_01":  {
+                                       "name":  "Zaruk Spore-Hunter",
+                                       "tone":  "jovial, agresivo, jadeante",
+                                       "elevenlabs_voice_slot":  "EL_SLOT_BH_ZARUK"
+                                   },
+                     "ENM_MB_02":  {
+                                       "name":  "Vex Kryo-Sniper",
+                                       "tone":  "calmo, seco, susurrante",
+                                       "elevenlabs_voice_slot":  "EL_SLOT_BH_VEX"
+                                   },
+                     "ENM_MB_03":  {
+                                       "name":  "Brakka Ironhide",
+                                       "tone":  "grave, metálico, lento",
+                                       "elevenlabs_voice_slot":  "EL_SLOT_BH_BRAKKA"
+                                   }
+                 },
+    "cues":  [
+                 {
+                     "id":  "L01_INTRO_VEYRA",
+                     "level":  1,
+                     "trigger":  "LS_L01_Intro",
+                     "speaker":  "VEYRA",
+                     "text":  "Registren el Sector 4. No dejen piedra sin levantar. El Padawan está aquí.",
+                     "src_line":  87,
+                     "elevenlabs_voice_slot":  "EL_SLOT_VEYRA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L01_INTRO_KAELEN",
+                     "level":  1,
+                     "trigger":  "LS_L01_Intro",
+                     "speaker":  "KAELEN",
+                     "text":  "Lo sé, Kal. Cinco años escondidos… y se acabó el tiempo. Quédate cerca de mí.",
+                     "src_line":  90,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L01_OUTRO_SERA",
+                     "level":  1,
+                     "trigger":  "LS_L01_Outro",
+                     "speaker":  "SERA",
+                     "text":  "¡Si piensas quedarte a charlar con la Inquisición, hazlo en otra nave! ¡Sube ya, chico!",
+                     "src_line":  106,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L01_OUTRO_KAELEN",
+                     "level":  1,
+                     "trigger":  "LS_L01_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "Mi maestro ocultó el primer nodo allí. Si la Inquisición lo encuentra antes que nosotros… todo habrá sido en vano.",
+                     "src_line":  107,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L02_INTRO_SERA",
+                     "level":  2,
+                     "trigger":  "LS_L02_Intro",
+                     "speaker":  "SERA",
+                     "text":  "Tormenta iónica en la atmósfera alta. Si bajan cazas imperiales, tendrás tres minutos para volver.",
+                     "src_line":  126,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L02_OUTRO_TAHL",
+                     "level":  2,
+                     "trigger":  "Node1_Hologram",
+                     "speaker":  "TAHL",
+                     "text":  "Si escuchas esto, Kaelen, el Templo ha caído. No cargues solo con el pasado… protege el futuro. Los nodos te guiarán.",
+                     "src_line":  141,
+                     "elevenlabs_voice_slot":  "EL_SLOT_TAHL",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L02_OUTRO_KAELEN",
+                     "level":  2,
+                     "trigger":  "LS_L02_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "No dejaremos que Malakor toque otro santuario. Vamos, Kal.",
+                     "src_line":  143,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L03_OUTRO_KAELEN",
+                     "level":  3,
+                     "trigger":  "LS_L03_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "No nos queda tiempo para escondernos. Si el Imperio tiene el nodo de Lothal, iremos a sacárselo de las manos.",
+                     "src_line":  178,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L03_MB_INTRO_ZARUK",
+                     "level":  3,
+                     "trigger":  "MiniBoss_ENM_MB_01_Intro",
+                     "speaker":  "ENM_MB_01",
+                     "text":  "¡Eh, Jedi! El Gremio paga bien por cabezas de Padawan. ¡Y yo cobro desde el aire!",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_ZARUK",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L03_MB_PHASE2_ZARUK",
+                     "level":  3,
+                     "trigger":  "MiniBoss_ENM_MB_01_Phase2",
+                     "speaker":  "ENM_MB_01",
+                     "text":  "¿Esquivas esporas? ¡Veamos cómo esquivas el fuego!",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_ZARUK",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L03_MB_DEFEAT_ZARUK",
+                     "level":  3,
+                     "trigger":  "MiniBoss_ENM_MB_01_Defeat",
+                     "speaker":  "ENM_MB_01",
+                     "text":  "Maldita selva… Dile al Gremio que… esto no cuenta.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_ZARUK",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L04_INTRO_SERA",
+                     "level":  4,
+                     "trigger":  "LS_L04_Intro",
+                     "speaker":  "SERA",
+                     "text":  "Escudo antiaéreo activo en toda la planta. Tendrás que entrar por la autopista, chico.",
+                     "src_line":  197,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L04_INTRO_KAELEN",
+                     "level":  4,
+                     "trigger":  "LS_L04_Intro",
+                     "speaker":  "KAELEN",
+                     "text":  "Perfecto. Me vendrá bien un vehículo.",
+                     "src_line":  197,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L04_OUTRO_SERA",
+                     "level":  4,
+                     "trigger":  "LS_L04_Outro",
+                     "speaker":  "SERA",
+                     "text":  "Es una trampa de manual, Kaelen. Lo sabes, ¿verdad?",
+                     "src_line":  213,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L04_OUTRO_KAELEN",
+                     "level":  4,
+                     "trigger":  "LS_L04_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "Sí. Pero también es la única forma de quitarla de encima antes de llegar a los nodos internos. Prepara la Aegis-9.",
+                     "src_line":  213,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L05_INTRO_VEYRA",
+                     "level":  5,
+                     "trigger":  "LS_L05_Intro",
+                     "speaker":  "VEYRA",
+                     "text":  "Corre todo lo que quieras, Padawan. Tus maestros murieron mirando atrás.",
+                     "src_line":  233,
+                     "elevenlabs_voice_slot":  "EL_SLOT_VEYRA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L05_OUTRO_KAELEN_1",
+                     "level":  5,
+                     "trigger":  "LS_L05_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "No soy como ellos, Veyra. Se acabó.",
+                     "src_line":  247,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L05_OUTRO_VEYRA",
+                     "level":  5,
+                     "trigger":  "LS_L05_Outro",
+                     "speaker":  "VEYRA",
+                     "text":  "Crees que ganaste… Lord Malakor ya está abriendo el glaciar de Ilum. Cuando termine, no quedará ni un cristal que responda a los Jedi.",
+                     "src_line":  248,
+                     "elevenlabs_voice_slot":  "EL_SLOT_VEYRA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L05_OUTRO_KAELEN_2",
+                     "level":  5,
+                     "trigger":  "LS_L05_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "Entonces vamos a Ilum. A salvar el quinto nodo… y a forjar un nuevo comienzo.",
+                     "src_line":  249,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L06_MB_INTRO_VEX",
+                     "level":  6,
+                     "trigger":  "MiniBoss_ENM_MB_02_Intro",
+                     "speaker":  "ENM_MB_02",
+                     "text":  "Respira despacio, Jedi. Con este frío, cada aliento marca dónde estás.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_VEX",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L06_MB_PHASE2_VEX",
+                     "level":  6,
+                     "trigger":  "MiniBoss_ENM_MB_02_Phase2",
+                     "speaker":  "ENM_MB_02",
+                     "text":  "Me has encontrado. Qué pena… tenía más hielo.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_VEX",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L06_MB_DEFEAT_VEX",
+                     "level":  6,
+                     "trigger":  "MiniBoss_ENM_MB_02_Defeat",
+                     "speaker":  "ENM_MB_02",
+                     "text":  "Buen movimiento. No lo vi venir… y eso no me pasa nunca.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_VEX",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L06_OUTRO_MALAKOR",
+                     "level":  6,
+                     "trigger":  "LS_L06_Outro",
+                     "speaker":  "MALAKOR",
+                     "text":  "El aprendiz de Orin Tahl… aferrándose a reliquias muertas. ¿Crees que el Archivo salvará a alguien? Solo prolongas el dolor.",
+                     "src_line":  284,
+                     "elevenlabs_voice_slot":  "EL_SLOT_MALAKOR",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L06_OUTRO_KAELEN",
+                     "level":  6,
+                     "trigger":  "LS_L06_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "El Archivo no es el pasado, Malakor. Es una promesa. Y no vas a borrarla.",
+                     "src_line":  285,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L07_INTRO_SERA",
+                     "level":  7,
+                     "trigger":  "LS_L07_Intro",
+                     "speaker":  "SERA",
+                     "text":  "Este lugar me eriza la piel, Kaelen. Los sensores detectan ecos de energía que no son imperiales.",
+                     "src_line":  304,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L07_INTRO_KAELEN",
+                     "level":  7,
+                     "trigger":  "LS_L07_Intro",
+                     "speaker":  "KAELEN",
+                     "text":  "Lo siento. Quédate con los motores calientes, Sera.",
+                     "src_line":  304,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L08_INTRO_SERA",
+                     "level":  8,
+                     "trigger":  "LS_L08_Intro",
+                     "speaker":  "SERA",
+                     "text":  "¿El Dique 12 de Corellia? Trabajé cinco años soldando cascos allí. Esta vez jugamos en mi casa, Kaelen.",
+                     "src_line":  320,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L08_MID_SERA",
+                     "level":  8,
+                     "trigger":  "Drydock_Radio",
+                     "speaker":  "SERA",
+                     "text":  "Cinco años de mi vida en estas vigas. Le pasé todos los conductos de mantenimiento a Kal.",
+                     "src_line":  339,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L08_MID_KAELEN",
+                     "level":  8,
+                     "trigger":  "Drydock_Radio",
+                     "speaker":  "KAELEN",
+                     "text":  "Gracias, Sera. No habríamos llegado tan lejos sin ti.",
+                     "src_line":  339,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L08_OUTRO_SERA",
+                     "level":  8,
+                     "trigger":  "LS_L08_Outro",
+                     "speaker":  "SERA",
+                     "text":  "Moraband… el cementerio Sith. Si bajas ahí, la Aegis-9 no podrá acercarse por las tormentas eléctricas.",
+                     "src_line":  355,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L08_OUTRO_KAELEN",
+                     "level":  8,
+                     "trigger":  "LS_L08_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "Entonces bajaré solo con Kal. Malakor tiene los nodos ocho y nueve allí. Es la única forma de llegar a Tython.",
+                     "src_line":  355,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L09_INTRO_KAELEN",
+                     "level":  9,
+                     "trigger":  "LS_L09_Intro",
+                     "speaker":  "KAELEN",
+                     "text":  "No es una falla, Kal. Es este lugar. Quédate conmigo.",
+                     "src_line":  374,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L09_MB_INTRO_BRAKKA",
+                     "level":  9,
+                     "trigger":  "MiniBoss_ENM_MB_03_Intro",
+                     "speaker":  "ENM_MB_03",
+                     "text":  "Beskar y ceniza. Eso es todo lo que queda aquí. Y pronto, tú.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_BRAKKA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L09_MB_PHASE2_BRAKKA",
+                     "level":  9,
+                     "trigger":  "MiniBoss_ENM_MB_03_Phase2",
+                     "speaker":  "ENM_MB_03",
+                     "text":  "¡Rompiste mi blindaje! ¡Ahora vas a conocer el fuego de verdad!",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_BRAKKA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L09_MB_DEFEAT_BRAKKA",
+                     "level":  9,
+                     "trigger":  "MiniBoss_ENM_MB_03_Defeat",
+                     "speaker":  "ENM_MB_03",
+                     "text":  "Ni el beskar… detiene… a un Jedi con algo por lo que luchar.",
+                     "src_line":  null,
+                     "new":  true,
+                     "elevenlabs_voice_slot":  "EL_SLOT_BH_BRAKKA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L09_OUTRO_KAELEN",
+                     "level":  9,
+                     "trigger":  "LS_L09_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "Maestro Tahl… ya entendí lo que querías enseñarme. La Orden no son los muros del Templo. Somos nosotros.",
+                     "src_line":  390,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L10_INTRO_SERA",
+                     "level":  10,
+                     "trigger":  "LS_L10_Intro",
+                     "speaker":  "SERA",
+                     "text":  "Te dejo en la cresta baja, Kaelen. Mantendré a sus cazas ocupados todo lo que pueda. ¡Acaba con esto!",
+                     "src_line":  409,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L10_BOSS_MALAKOR",
+                     "level":  10,
+                     "trigger":  "Boss_Phase3_SaberClash",
+                     "speaker":  "MALAKOR",
+                     "text":  "¡Solo guardas cenizas, niño!",
+                     "src_line":  422,
+                     "elevenlabs_voice_slot":  "EL_SLOT_MALAKOR",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L10_BOSS_KAELEN",
+                     "level":  10,
+                     "trigger":  "Boss_Phase3_SaberClash",
+                     "speaker":  "KAELEN",
+                     "text":  "¡No son cenizas… son semillas!",
+                     "src_line":  422,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L10_OUTRO_SERA",
+                     "level":  10,
+                     "trigger":  "LS_L10_Outro",
+                     "speaker":  "SERA",
+                     "text":  "¿Y ahora a dónde vamos, Caballero Jedi?",
+                     "src_line":  427,
+                     "elevenlabs_voice_slot":  "EL_SLOT_SERA",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 },
+                 {
+                     "id":  "L10_OUTRO_KAELEN",
+                     "level":  10,
+                     "trigger":  "LS_L10_Outro",
+                     "speaker":  "KAELEN",
+                     "text":  "A donde nos necesiten.",
+                     "src_line":  427,
+                     "elevenlabs_voice_slot":  "EL_SLOT_KAELEN",
+                     "voice_status":  "subtitle_only",
+                     "elevenlabs_credits":  0
+                 }
+             ]
+}
