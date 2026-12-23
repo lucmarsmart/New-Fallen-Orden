@@ -39,7 +39,10 @@ def pick_sfx():
         for p in allf:
             if p in used:
                 continue
-            mb = os.path.getsize(p) / 1048576.0
+            try:
+                mb = os.path.getsize(p) / 1048576.0
+            except OSError:
+                continue
             if mb > MAX_MB or mb < 0.02:
                 continue
             key = os.path.basename(os.path.dirname(p)) + "/" + os.path.basename(p)

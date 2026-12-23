@@ -92,7 +92,7 @@ def create_sequence(seq_name, fps, start_frame, end_frame, shots_spec, cue_ids):
         report["warnings"].append(f"Frame rate/range warning on {seq_name}: {exc}")
 
     try:
-        cam_cut_track = seq.add_master_track(unreal.MovieSceneCameraCutTrack)
+        cam_cut_track = seq.add_track(unreal.MovieSceneCameraCutTrack) if hasattr(seq, "add_track") else seq.add_master_track(unreal.MovieSceneCameraCutTrack)
         cam_binding = seq.add_spawnable_from_class(unreal.CineCameraActor)
         cam_binding_id = seq.get_binding_id(cam_binding)
 

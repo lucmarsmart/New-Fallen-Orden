@@ -193,6 +193,13 @@ def add_mpc_scalar(mat, mpc, param_name, x, y):
         return None
 
 
+def safe_recompile(mat):
+    try:
+        MEL.recompile_material(mat)
+    except Exception as exc:
+        report["warnings"].append(f"Skipped recompile (headless/no-RHI) for {mat.get_name()}: {exc}")
+
+
 def connect_weather_wetness_roughness(mat, base_rough_node, wet_rough_val, mpc, x, y):
     """Blends material roughness toward wet glossy value via MPC_EnvironmentWeather.WetnessAmount."""
     wet_mpc = add_mpc_scalar(mat, mpc, "WetnessAmount", x - 260, y + 120)
@@ -232,7 +239,7 @@ def build_skin_master(mpc, skin_profile):
     MEL.connect_material_property(spec, "", unreal.MaterialProperty.MP_SPECULAR)
     connect_weather_wetness_roughness(mat, rough, 0.16, mpc, -220, 120)
 
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -265,7 +272,7 @@ def build_eye_master():
     except Exception:
         pass
 
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -289,7 +296,7 @@ def build_hair_master():
     MEL.connect_material_property(root_col, "", unreal.MaterialProperty.MP_BASE_COLOR)
     MEL.connect_material_property(spec, "", unreal.MaterialProperty.MP_SPECULAR)
     MEL.connect_material_property(rough, "", unreal.MaterialProperty.MP_ROUGHNESS)
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -349,7 +356,7 @@ def build_pbr_polyhaven_master(name, default_tint, default_metallic, default_rou
         ao_node = add_tex_param(mat, "AOMap", ao_tex, unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR, -600, 680)
         MEL.connect_material_property(ao_node, "R", unreal.MaterialProperty.MP_AMBIENT_OCCLUSION)
 
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 

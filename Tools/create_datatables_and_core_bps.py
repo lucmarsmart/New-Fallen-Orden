@@ -83,7 +83,11 @@ def make_datatable(path, struct, rows):
         return None
     res = unreal.DataTableFunctionLibrary.fill_data_table_from_json_string(dt, json.dumps(rows))
     names = [str(n) for n in unreal.DataTableFunctionLibrary.get_data_table_row_names(dt)]
-    log(path, "rows imported:", len(names), "problems:", list(res) if res else "none")
+    log(path, "rows imported:", len(names), "ok:", res)
+    if not res or len(names) == 0:
+        err("fill_data_table_from_json_string failed for", path)
+        FAILED.append(path)
+        return None
     EAL.save_loaded_asset(dt)
     CREATED.append(path)
     return dt
@@ -138,7 +142,8 @@ def make_bp(path, parent_cls, widget=False):
     if asset:
         EAL.save_loaded_asset(asset)
         CREATED.append(path)
-        log("created", path, "parent", parent_cls.get_name())
+        cname = getattr(parent_cls, "__name__", None) or parent_cls.get_name()
+        log("created", path, "parent", cname)
     else:
         err("failed", path)
         FAILED.append(path)

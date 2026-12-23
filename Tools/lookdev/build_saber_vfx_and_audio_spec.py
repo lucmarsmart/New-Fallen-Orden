@@ -94,6 +94,13 @@ def add_vector(mat, name, col, x, y):
     return n
 
 
+def safe_recompile(mat):
+    try:
+        MEL.recompile_material(mat)
+    except Exception as exc:
+        report["warnings"].append(f"Skipped recompile (headless/no-RHI) for {mat.get_name()}: {exc}")
+
+
 def build_kyber_blade_master():
     mat, _ = load_or_create(SABER_VFX_DIR, "M_KyberBlade_Master", unreal.Material, unreal.MaterialFactoryNew())
     if mat is None:
@@ -122,7 +129,7 @@ def build_kyber_blade_master():
     MEL.connect_material_expressions(intensity, "", mul, "B")
     MEL.connect_material_property(mul, "", unreal.MaterialProperty.MP_EMISSIVE_COLOR)
 
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -175,7 +182,7 @@ def build_scorch_decal_material():
     MEL.connect_material_property(rough, "", unreal.MaterialProperty.MP_ROUGHNESS)
     MEL.connect_material_property(em_boost, "", unreal.MaterialProperty.MP_EMISSIVE_COLOR)
 
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -199,7 +206,7 @@ def build_simple_emissive_vfx_mat(pkg, name, color, intensity, additive=True):
     MEL.connect_material_expressions(col, "", mul, "A")
     MEL.connect_material_expressions(pwr, "", mul, "B")
     MEL.connect_material_property(mul, "", unreal.MaterialProperty.MP_EMISSIVE_COLOR)
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -223,7 +230,7 @@ def build_force_distortion_material():
         MEL.connect_material_property(refract, "", unreal.MaterialProperty.MP_REFRACTION)
     except Exception:
         pass
-    MEL.recompile_material(mat)
+    safe_recompile(mat)
     save_asset(mat)
     return mat
 
@@ -265,7 +272,7 @@ def build_audio_bindings_manifest():
     for root in scan_roots:
         if EAL.does_directory_exist(root):
             assets = EAL.list_assets(root, recursive=True, include_folder=False)
-            found_by_root[root] = assets[:200]
+            found_by_root[root] = [str(a) for a in assets[:200]]
             total += len(assets)
         else:
             found_by_root[root] = []
