@@ -99,7 +99,7 @@
                        "BossArchetype":  "HeavyConstruct_MultiPhaseBoss",
                        "CollectiblesSummary":  {
                                                    "ArchiveNodes":  1,
-                                                   "Holocrons":  1,
+                                                   "Holocrons":  2,
                                                    "Relics":  2,
                                                    "ForceEchoes":  1
                                                },
@@ -510,7 +510,7 @@
                                         "ExtraTripoCredits":  0
                                     },
                        "CollectiblesSummary":  {
-                                                   "ArchiveNodes":  1,
+                                                   "ArchiveNodes":  2,
                                                    "Holocrons":  2,
                                                    "Relics":  2,
                                                    "ForceEchoes":  2
